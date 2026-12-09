@@ -1,0 +1,5 @@
+( block 0 ( always_comb ( ls ( := top.add1.v top.a ) ( := top.add1.add1 8'bxxxxxxxx ) ( := top.add1.add1 ( + top.add1.v 8'b1 ) ) ( := top.w top.add1.add1 ) ) ) )
+( block 1 ( always ( event ( ( posedge top.clk ) ) ( ls ( := top.counter.inc 8'b1 ) ( ls ( noop ) ( ls ( := top.counter.count ( + top.counter.count top.counter.inc ) ) ( := top.counter.counter top.counter.count ) ) ) ( := top.add1.v top.counter.counter ) ( := top.add1.add1 8'bxxxxxxxx ) ( := top.add1.add1 ( + top.add1.v 8'b1 ) ) ( <= top.y top.add1.add1 ) ) ) ) )
+( inputs )
+( declared top.clk[1] top.a[8] top.y[8] top.w[8] top.counter.inc[8] top.counter.counter[8] top.counter.count[8] top.add1.v[8] top.add1.add1[8] )
+( init top.w 8'bzzzzzzzz )

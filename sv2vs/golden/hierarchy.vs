@@ -1,0 +1,8 @@
+( block 0 ( always ( event ( ( select 32'sb0 32'sb0 top.s ) ) ( := ( select 32'sb0 32'sb0 top.t ) ( ~ ( select 32'sb0 32'sb0 top.s ) ) ) ) ) )
+( block 1 ( always ( event ( ( select 32'sb0 32'sb0 top.s ) ) ( := top.m.0.probe ( select 32'sb0 32'sb0 top.s ) ) ) ) )
+( block 2 ( always ( event ( ( select 32'sb1 32'sb1 top.s ) ) ( := ( select 32'sb1 32'sb1 top.t ) ( ~ ( select 32'sb1 32'sb1 top.s ) ) ) ) ) )
+( block 3 ( always ( event ( ( select 32'sb1 32'sb1 top.s ) ) ( := top.m.1.probe ( select 32'sb1 32'sb1 top.s ) ) ) ) )
+( block 4 ( initial  ( ls ( := top.s 2'b10 ) ( if ( == top.m.0.probe 1'b0 ) ( assert 1 ) ) ) ) )
+( inputs )
+( declared top.s[2] top.t[2] top.m.0.probe[1] top.m.1.probe[1] )
+( init top.t 2'bzz )

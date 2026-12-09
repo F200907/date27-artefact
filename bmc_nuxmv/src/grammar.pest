@@ -1,0 +1,150 @@
+WHITESPACE = _{ " " | "\t" | NEWLINE }
+COMMENT    = _{ ("/*" ~ (!"*/" ~ ANY)* ~ "*/") | ("//" ~ (!NEWLINE ~ ANY)* ~ NEWLINE) }
+
+id     = @{ ASCII_ALPHA ~ (ASCII_ALPHANUMERIC | "_" | ".")* }
+number = @{ ASCII_DIGIT+ }
+bit    = @{ "0" | "1" | "x" | "X" | "z" | "Z" }
+// Compound-atomic (`$`): a non-atomic `bit+` would skip WHITESPACE between
+// two adjacent operands and eat the next literal's leading digit, e.g.
+// `( + 1'b1 1'b1 )` would misparse. `$` keeps the inner `number`/`bit` pairs
+// (unlike `@`) for `parse_value` to read. `signed` is its own rule so the
+// `s` marker survives: a word-level SMV constant needs both the declared
+// width and signedness.
+signed = { "s" }
+value  = ${ number ~ ("'" ~ signed? ~ "b" ~ bit+)? }
+
+stmt = {
+    "(" ~ (ls | if_then_else | if_then | while_loop | dowhile_loop | forever_loop | blocking_assign | non_blocking_assign | skip | delay | event | finish | call | assert) ~ ")"
+}
+
+ls                  = { "ls" ~ stmt* }
+if_then             = { "if" ~ expr ~ stmt }
+if_then_else        = { "if" ~ expr ~ stmt ~ stmt }
+blocking_assign     = { ":=" ~ expr ~ expr }
+non_blocking_assign = { "<=" ~ expr ~ expr }
+skip                = { "noop" }
+// The three loop heads. They are the only statements whose flattening produces
+// a backward edge in the position graph; everything else about them is the
+// `if` the guard already is. `for` and constant `repeat` have no head of their
+// own; sv2vs lowers them (`--loops`) into these.
+while_loop          = { "while" ~ expr ~ stmt }
+dowhile_loop        = { "dowhile" ~ expr ~ stmt }
+forever_loop        = { "forever" ~ stmt }
+delay               = { "delay" ~ expr ~ stmt }
+event_item          = { "(" ~ (posedge | negedge | bothedge) ~ expr ~ ")" | expr }
+posedge             = { "posedge" }
+negedge             = { "negedge" }
+bothedge            = { "edge" }
+event               = { "event" ~ "(" ~ event_item* ~ ")" ~ stmt }
+call                = { "call" ~ id ~ expr* }
+assert              = { "assert" ~ expr }
+// `$finish`: the global halt, distinct from a process reaching the end of
+// its own body. It takes no operand: the LRM's optional `n` (1800-2023 20.2)
+// only selects a diagnostic message, so it has nothing to say to a model.
+finish              = { "finish" }
+
+// `call` also appears in expression position for `$random`/`$signed`/
+// `$unsigned` return values: `q = $signed(n)/$signed(d)` is
+// `( / ( call signed n ) ( call signed d ) )`.
+expr = {
+    "(" ~ (binary | unary | select | conditional | concat | resolve | mintypmax | call) ~ ")"
+  | id
+  | value
+}
+
+// Multi-driver net resolution, LRM 1800-2023 6.6: the drivers' contributions
+// and the net kind whose table combines them. A head rather than a formula
+// inlined by the producer because every one of those tables distinguishes `x`
+// from `z`, and which of the two the model has is the encoder's `XzMode`.
+resolve  = { "resolve" ~ (net_wire | net_wand | net_wor) ~ expr+ }
+net_wire = { "wire" }
+net_wand = { "wand" }
+net_wor  = { "wor" }
+
+// Ordered choice: every multi-char token must precede any shorter operator it
+// has as a prefix (e.g. `===` before `==`), or pest commits to the prefix.
+// Every signed head (`/s`, `>>s`, `<=s`, ...) has its unsigned twin as a
+// proper prefix, so each `*_s` rule must come before the twin it extends.
+binary    = { (add | sub | pow | mul | div_s | div | mod_s | modulo | xor | logic_and | bit_and | logic_or | bit_or | rshift_s | rshift | lshift | ceq | eq | cneq | neq | geq_s | geq | gte_s | gte | leq_s | leq | lte_s | lte) ~ expr ~ expr }
+add       = { "+" }
+sub       = { "-" }
+// Before `mul`: `*` is a proper prefix of `**`, so the ordered choice must
+// offer the longer token first (the same rule the `*_s` heads below follow).
+pow       = { "**" }
+mul       = { "*" }
+div       = { "/" }
+modulo    = { "%" }
+xor       = { "^" }
+bit_and   = { "&" }
+bit_or    = { "|" }
+logic_and = { "&&" }
+logic_or  = { "||" }
+rshift    = { ">>" }
+lshift    = { "<<" }
+eq        = { "==" }
+ceq       = { "===" }
+neq       = { "!=" }
+cneq      = { "!==" }
+leq       = { "<=" }
+lte       = { "<" }
+gte       = { ">" }
+geq       = { ">=" }
+
+// The signed reading of the seven heads whose answer depends on it.
+// Values stay unsigned words; signedness is a property of the operation
+// (LRM 1800-2023 11.8.1), so it is spelled on the head and nowhere else.
+// `>>s` is Verilog's `>>>`, spelled with the same suffix as the rest rather
+// than with its own token so that "head + s = the signed reading" is one rule.
+div_s     = { "/s" }
+mod_s     = { "%s" }
+rshift_s  = { ">>s" }
+leq_s     = { "<=s" }
+lte_s     = { "<s" }
+gte_s     = { ">s" }
+geq_s     = { ">=s" }
+
+unary      = { (bit_not | logic_not | negate | reduce_and | reduce_or | reduce_xor) ~ expr }
+bit_not    = { "~" }
+logic_not  = { "!" }
+negate     = { "-" }
+reduce_and = { "u&" }
+reduce_or  = { "u|" }
+reduce_xor = { "u^" }
+
+conditional = { "?" ~ expr ~ expr ~ expr }
+
+select    = { "select" ~ expr ~ expr ~ expr }
+mintypmax = { "mintypmax" ~ value ~ value ~ value }
+concat    = { "concat" ~ expr* }
+
+// `always_comb`/`always_ff` MUST precede the general `always`, or pest's ordered
+// choice commits to `always` and leaves `_comb`/`_ff` unconsumed.
+block       = {
+    "block" ~ label ~ "(" ~ (initial | always_comb | always_ff | always | cont_assign) ~ ")"
+}
+// Exactly one dotted number, not a sequence of labels.
+label       = { number ~ ("." ~ number)* }
+initial     = { "initial" ~ stmt }
+always_comb = { "always_comb" ~ stmt }
+always_ff   = { "always_ff" ~ stmt }
+// General always block: under the relaxed subset a block may mix blocking and
+// non-blocking assignments, so it is neither _comb nor _ff.
+always      = { "always" ~ stmt }
+cont_assign = { "assign" ~ expr ~ expr }
+
+variable =  { array | scalar }
+scalar   =  { id }
+array    = @{ id ~ "[" ~ number ~ "]" }
+
+inputs   = { "inputs" ~ variable* }
+declared = { "declared" ~ variable* }
+// Declaration initialiser (`logic a = 1'b1`), one trailer per variable,
+// separate from `declared` rather than a suffix on it.
+init     = { "init" ~ variable ~ value }
+// `Bundled ⊆ 2^ContAssgn`: a SET of `assign` blocks that fire together.
+bundled  = { "bundled" ~ label+ }
+// `Atomic_l ⊆ 2^ℕ`: one set of consecutive positions inside the process
+// labelled `label`. Repeat the trailer for several sets of the same process.
+atomic   = { "atomic" ~ label ~ number+ }
+
+top = { ("(" ~ (block | inputs | declared | init | bundled | atomic) ~ ")")+ }

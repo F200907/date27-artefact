@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+cmake -B build -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DCMAKE_BUILD_TYPE=Debug \
+	-DCMAKE_C_FLAGS_DEBUG="-g -O0" \
+	-DCMAKE_CXX_FLAGS_DEBUG="-g -O0"

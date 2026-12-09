@@ -1,0 +1,116 @@
+# quick.list -- the fast path for ./run.sh. 100 files, ~1 min at JOBS=8.
+#
+# NOT a representative sample, and no agreement rate should be computed over
+# it. It was selected from reference/free.tsv to be cheap and to carry every
+# outcome class, so it over-weights the mismatch classes on purpose:
+#
+#   drop TIMEOUT (load-dependent) and any row over 2000 ms, then cap
+#   MATCH-PASS at 40, NO-XLATE at 15, VACUOUS at 8, everything else uncapped;
+#   add back the single ENCODE-LIMIT row, which is slower than the cap.
+#
+# Result: 40 MATCH-PASS, 18 MISMATCH-FAIL, 15 NO-XLATE, 10 IR-REJECT,
+# 8 VACUOUS, 3 NO-REFERENCE, 3 MATCH-FAIL, 1 MISMATCH-PASS, 1 SOLVER-FAIL,
+# 1 ENCODE-LIMIT -- all ten non-timeout classes.
+#
+# What a run over this list checks is per-file agreement with the checked-in
+# rows (./compare.sh), not a rate. For rates: ./run.sh full
+addsr.v
+addwide.v
+always3.1.11A.v
+always3.1.11B.v
+always3.1.12A.v
+always3.1.12B.v
+always3.1.12C.v
+always3.1.1C.v
+always3.1.1D.v
+always3.1.1E.v
+always3.1.1F.v
+always3.1.1G.v
+always3.1.1H.v
+always3.1.1I.v
+always3.1.1J.v
+always3.1.1K.v
+always3.1.3B2.v
+always3.1.3D2.v
+always3.1.3E2.v
+always3.1.4A.v
+always3.1.4B.v
+always3.1.4C.v
+always3.1.4F.v
+always3.1.4G.v
+always3.1.4H.v
+always3.1.4I.v
+always3.1.5A.v
+always3.1.5B.v
+always3.1.5C.v
+always3.1.5D.v
+always3.1.5E.v
+always3.1.5F.v
+always3.1.6B.v
+always3.1.6D.v
+andnot1.v
+arith-unknown.v
+array6.v
+array_word_width2.v
+assign3.2A.v
+assign_add.v
+assign_mem1.v
+attrib01_module.v
+attrib02_port_decl.v
+attrib03_parameter.v
+attrib04_net_var.v
+attrib05_port_conn.v
+attrib06_operator_suffix.v
+attrib07_func_call.v
+attrib08_mod_inst.v
+attrib09_case.v
+attrib_expr.v
+bitwidth2.v
+bitwidth.v
+blankport.v
+bnot.v
+br1001.v
+br1027.v
+br919.v
+br948.v
+br961.v
+br972.v
+br990.v
+br991a.v
+br999.v
+br_gh103.v
+br_gh12.v
+br_gh13.v
+br_gh14.v
+br_gh15.v
+br_gh18.v
+br_gh199b.v
+br_gh19a.v
+case3.8A.v
+case3.8B.v
+case3.8C.v
+con_tri.v
+ga_mod.v
+inout4.v
+port-test5.v
+port-test6.v
+pr1478121.v
+pr1522570.v
+pr1581580.v
+pr1694427.v
+pr1695309.v
+pr1777103.v
+pr1913918b.v
+pr1956211.v
+pr2219441b.v
+pr2450244.v
+pr2470181a.v
+pr2470181b.v
+pr2974216b.v
+pr2974216.v
+repeat2.v
+repl_zero_wid_pass.v
+undefined_shift.v
+vardly.v
+wildsense2.v
+zero_repl.v

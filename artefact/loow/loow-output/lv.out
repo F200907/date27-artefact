@@ -1,0 +1,1376 @@
+Initialized native services in: /root/.gradle/native
+Initialized jansi services in: /root/.gradle/native
+Received JVM installation metadata from '/usr/lib/jvm/java-17-amazon-corretto': {JAVA_HOME=/usr/lib/jvm/java-17-amazon-corretto, JAVA_VERSION=17.0.7, JAVA_VENDOR=Amazon.com Inc., RUNTIME_NAME=OpenJDK Runtime Environment, RUNTIME_VERSION=17.0.7+7-LTS, VM_NAME=OpenJDK 64-Bit Server VM, VM_VERSION=17.0.7+7-LTS, VM_VENDOR=Amazon.com Inc., OS_ARCH=amd64}
+Found daemon DaemonInfo{pid=21436, address=[aaaafd65-50ba-4e9f-958c-b4745fd0da40 port:34725, addresses:[/127.0.0.1]], state=Idle, lastBusy=1693624486886, context=DefaultDaemonContext[uid=94adc17a-60ec-49d3-9e7e-d9a2342cdc73,javaHome=/usr/lib/jvm/java-17-amazon-corretto,daemonRegistryDir=/home/ray/.gradle/daemon,pid=21436,idleTimeout=10800000,priority=NORMAL,applyInstrumentationAgent=true,daemonOpts=--add-opens=java.base/java.util=ALL-UNNAMED,--add-opens=java.base/java.lang=ALL-UNNAMED,--add-opens=java.base/java.lang.invoke=ALL-UNNAMED,--add-opens=java.prefs/java.util.prefs=ALL-UNNAMED,--add-opens=java.base/java.nio.charset=ALL-UNNAMED,--add-opens=java.base/java.net=ALL-UNNAMED,--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED,-XX:MaxMetaspaceSize=384m,-XX:+HeapDumpOnOutOfMemoryError,-Xms256m,-Xmx512m,-Dfile.encoding=UTF-8,-Duser.country=US,-Duser.language=en,-Duser.variant]} however its context does not match the desired criteria.
+At least one daemon option is different.
+Wanted: DefaultDaemonContext[uid=null,javaHome=/usr/lib/jvm/java-17-amazon-corretto,daemonRegistryDir=/root/.gradle/daemon,pid=10,idleTimeout=null,priority=NORMAL,applyInstrumentationAgent=true,daemonOpts=--add-opens=java.base/java.util=ALL-UNNAMED,--add-opens=java.base/java.lang=ALL-UNNAMED,--add-opens=java.base/java.lang.invoke=ALL-UNNAMED,--add-opens=java.prefs/java.util.prefs=ALL-UNNAMED,--add-opens=java.base/java.nio.charset=ALL-UNNAMED,--add-opens=java.base/java.net=ALL-UNNAMED,--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED,-XX:MaxMetaspaceSize=384m,-XX:+HeapDumpOnOutOfMemoryError,-Xms256m,-Xmx512m,-Dfile.encoding=US-ASCII,-Duser.country=US,-Duser.language=en,-Duser.variant]
+Actual: DefaultDaemonContext[uid=94adc17a-60ec-49d3-9e7e-d9a2342cdc73,javaHome=/usr/lib/jvm/java-17-amazon-corretto,daemonRegistryDir=/home/ray/.gradle/daemon,pid=21436,idleTimeout=10800000,priority=NORMAL,applyInstrumentationAgent=true,daemonOpts=--add-opens=java.base/java.util=ALL-UNNAMED,--add-opens=java.base/java.lang=ALL-UNNAMED,--add-opens=java.base/java.lang.invoke=ALL-UNNAMED,--add-opens=java.prefs/java.util.prefs=ALL-UNNAMED,--add-opens=java.base/java.nio.charset=ALL-UNNAMED,--add-opens=java.base/java.net=ALL-UNNAMED,--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED,-XX:MaxMetaspaceSize=384m,-XX:+HeapDumpOnOutOfMemoryError,-Xms256m,-Xmx512m,-Dfile.encoding=UTF-8,-Duser.country=US,-Duser.language=en,-Duser.variant]
+
+  Looking for a different daemon...
+Removing daemon from the registry due to communication failure. Daemon information: DaemonInfo{pid=574, address=[e6829063-8509-41e1-a823-c4cebf7e51b7 port:33635, addresses:[/127.0.0.1]], state=Idle, lastBusy=1735934242327, context=DefaultDaemonContext[uid=e25c8b41-4ec7-48d2-8da6-e43a88b1f891,javaHome=/usr/lib/jvm/java-17-amazon-corretto,daemonRegistryDir=/root/.gradle/daemon,pid=574,idleTimeout=10800000,priority=NORMAL,applyInstrumentationAgent=true,daemonOpts=--add-opens=java.base/java.util=ALL-UNNAMED,--add-opens=java.base/java.lang=ALL-UNNAMED,--add-opens=java.base/java.lang.invoke=ALL-UNNAMED,--add-opens=java.prefs/java.util.prefs=ALL-UNNAMED,--add-opens=java.base/java.nio.charset=ALL-UNNAMED,--add-opens=java.base/java.net=ALL-UNNAMED,--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED,-XX:MaxMetaspaceSize=384m,-XX:+HeapDumpOnOutOfMemoryError,-Xms256m,-Xmx512m,-Dfile.encoding=US-ASCII,-Duser.country=US,-Duser.language=en,-Duser.variant]}
+Removing 1 daemon stop events from registry
+Previous Daemon (574) stopped at Mon Aug 10 07:06:26 GMT 2026 by user or operating system
+Starting a Gradle Daemon, 2 incompatible and 1 stopped Daemons could not be reused, use --status for details
+Starting process 'Gradle build daemon'. Working directory: /root/.gradle/daemon/8.3 Command: /usr/lib/jvm/java-17-amazon-corretto/bin/java --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.prefs/java.util.prefs=ALL-UNNAMED --add-opens=java.base/java.nio.charset=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED -XX:MaxMetaspaceSize=384m -XX:+HeapDumpOnOutOfMemoryError -Xms256m -Xmx512m -Dfile.encoding=US-ASCII -Duser.country=US -Duser.language=en -Duser.variant -cp /root/.gradle/wrapper/dists/gradle-8.3-bin/dxjbbhstwasg8cbags9q7cvli/gradle-8.3/lib/gradle-launcher-8.3.jar -javaagent:/root/.gradle/wrapper/dists/gradle-8.3-bin/dxjbbhstwasg8cbags9q7cvli/gradle-8.3/lib/agents/gradle-instrumentation-agent-8.3.jar org.gradle.launcher.daemon.bootstrap.GradleDaemon 8.3
+Successfully started process 'Gradle build daemon'
+An attempt to start the daemon took 0.42 secs.
+The client will now receive all logging from the daemon (pid: 48). The daemon log file: /root/.gradle/daemon/8.3/daemon-48.out.log
+Starting build in new daemon [memory: 512 MiB]
+Using 22 worker leases.
+Received JVM installation metadata from '/usr/lib/jvm/java-17-amazon-corretto': {JAVA_HOME=/usr/lib/jvm/java-17-amazon-corretto, JAVA_VERSION=17.0.7, JAVA_VENDOR=Amazon.com Inc., RUNTIME_NAME=OpenJDK Runtime Environment, RUNTIME_VERSION=17.0.7+7-LTS, VM_NAME=OpenJDK 64-Bit Server VM, VM_VERSION=17.0.7+7-LTS, VM_VENDOR=Amazon.com Inc., OS_ARCH=amd64}
+Watching the file system is configured to be enabled if available
+Not watching /root/qihe since the file system is not supported
+Not watching /root/qihe/buildSrc since the file system is not supported
+File system watching is active
+Starting Build
+Skipping Kotlin DSL script compilation (Settings/TopLevel/stage1) as it is up-to-date.
+Settings evaluated using settings file '/root/qihe/settings.gradle.kts'.
+Projects loaded. Root project using build file '/root/qihe/build.gradle'.
+Included projects: [root project 'qihe', project ':lambdav', project ':util', project ':verilog']
+Skipping Kotlin DSL script compilation (Settings/TopLevel/stage1) as it is up-to-date.
+
+> Configure project :buildSrc
+Evaluating project ':buildSrc' using build file '/root/qihe/buildSrc/build.gradle.kts'.
+Caching disabled for Kotlin DSL plugin specs accessors for classpath '8feb2b64a4ab3196ea6820bb7d13153b' because:
+  Build cache is disabled
+Skipping Kotlin DSL plugin specs accessors for classpath '8feb2b64a4ab3196ea6820bb7d13153b' as it is up-to-date.
+Caching disabled for Kotlin DSL script compilation (Project/TopLevel/stage1) because:
+  Build cache is disabled
+Skipping Kotlin DSL script compilation (Project/TopLevel/stage1) as it is up-to-date.
+The configuration detachedConfiguration1 is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+The configuration detachedConfiguration1 is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+The configuration detachedConfiguration1 is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+The configuration detachedConfiguration1 is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+Resource missing. [HTTP HEAD: https://plugins.gradle.org/m2/org/gradle/kotlin/kotlin-dsl/org.gradle.kotlin.kotlin-dsl.gradle.plugin/4.1.0/org.gradle.kotlin.kotlin-dsl.gradle.plugin-4.1.0.jar]
+The configuration :buildSrc:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+The configuration :buildSrc:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+The configuration :buildSrc:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+The configuration :buildSrc:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+Using Kotlin Gradle Plugin gradle81 variant
+kotlin scripting plugin: created the scripting discovery configuration: kotlinScriptDef
+kotlin scripting plugin: created the scripting discovery configuration: testKotlinScriptDef
+file or directory '/root/qihe/buildSrc/src/main/java', not found
+Caching disabled for Kotlin DSL accessors for project ':buildSrc' because:
+  Build cache is disabled
+Skipping Kotlin DSL accessors for project ':buildSrc' as it is up-to-date.
+Caching disabled for Kotlin DSL script compilation (Project/TopLevel/stage2) because:
+  Build cache is disabled
+Skipping Kotlin DSL script compilation (Project/TopLevel/stage2) as it is up-to-date.
+The configuration :buildSrc:mainSourceElements is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+Resolve mutations for :buildSrc:generateExternalPluginSpecBuilders (Thread[Execution worker Thread 2,5,main]) started.
+:buildSrc:generateExternalPluginSpecBuilders (Thread[included builds,5,main]) started.
+
+> Task :buildSrc:generateExternalPluginSpecBuilders UP-TO-DATE
+Caching disabled for task ':buildSrc:generateExternalPluginSpecBuilders' because:
+  Build cache is disabled
+Skipping task ':buildSrc:generateExternalPluginSpecBuilders' as it is up-to-date.
+Resolve mutations for :buildSrc:extractPrecompiledScriptPluginPlugins (Thread[included builds,5,main]) started.
+:buildSrc:extractPrecompiledScriptPluginPlugins (Thread[included builds,5,main]) started.
+
+> Task :buildSrc:extractPrecompiledScriptPluginPlugins UP-TO-DATE
+Caching disabled for task ':buildSrc:extractPrecompiledScriptPluginPlugins' because:
+  Build cache is disabled
+Skipping task ':buildSrc:extractPrecompiledScriptPluginPlugins' as it is up-to-date.
+Resolve mutations for :buildSrc:compilePluginsBlocks (Thread[included builds,5,main]) started.
+:buildSrc:compilePluginsBlocks (Thread[included builds,5,main]) started.
+
+> Task :buildSrc:compilePluginsBlocks UP-TO-DATE
+Caching disabled for task ':buildSrc:compilePluginsBlocks' because:
+  Build cache is disabled
+Skipping task ':buildSrc:compilePluginsBlocks' as it is up-to-date.
+Resolve mutations for :buildSrc:generatePrecompiledScriptPluginAccessors (Thread[included builds,5,main]) started.
+:buildSrc:generatePrecompiledScriptPluginAccessors (Thread[included builds,5,main]) started.
+
+> Task :buildSrc:generatePrecompiledScriptPluginAccessors UP-TO-DATE
+Caching disabled for task ':buildSrc:generatePrecompiledScriptPluginAccessors' because:
+  Build cache is disabled
+Skipping task ':buildSrc:generatePrecompiledScriptPluginAccessors' as it is up-to-date.
+Resolve mutations for :buildSrc:generateScriptPluginAdapters (Thread[included builds,5,main]) started.
+:buildSrc:generateScriptPluginAdapters (Thread[included builds,5,main]) started.
+
+> Task :buildSrc:generateScriptPluginAdapters UP-TO-DATE
+Caching disabled for task ':buildSrc:generateScriptPluginAdapters' because:
+  Build cache is disabled
+Skipping task ':buildSrc:generateScriptPluginAdapters' as it is up-to-date.
+Resolve mutations for :buildSrc:compileKotlin (Thread[included builds,5,main]) started.
+:buildSrc:compileKotlin (Thread[included builds,5,main]) started.
+
+> Task :buildSrc:compileKotlin UP-TO-DATE
+Transforming gradle-api-8.3.jar with ClasspathEntrySnapshotTransform
+Transforming groovy-3.0.17.jar with ClasspathEntrySnapshotTransform
+Transforming groovy-ant-3.0.17.jar with ClasspathEntrySnapshotTransform
+Transforming groovy-astbuilder-3.0.17.jar with ClasspathEntrySnapshotTransform
+Transforming groovy-console-3.0.17.jar with ClasspathEntrySnapshotTransform
+Transforming groovy-datetime-3.0.17.jar with ClasspathEntrySnapshotTransform
+Transforming groovy-dateutil-3.0.17.jar with ClasspathEntrySnapshotTransform
+Transforming groovy-groovydoc-3.0.17.jar with ClasspathEntrySnapshotTransform
+Transforming groovy-json-3.0.17.jar with ClasspathEntrySnapshotTransform
+Transforming groovy-nio-3.0.17.jar with ClasspathEntrySnapshotTransform
+Transforming groovy-sql-3.0.17.jar with ClasspathEntrySnapshotTransform
+Transforming groovy-templates-3.0.17.jar with ClasspathEntrySnapshotTransform
+Transforming groovy-test-3.0.17.jar with ClasspathEntrySnapshotTransform
+Transforming groovy-xml-3.0.17.jar with ClasspathEntrySnapshotTransform
+Transforming javaparser-core-3.17.0.jar with ClasspathEntrySnapshotTransform
+Transforming kotlin-stdlib-1.9.0.jar with ClasspathEntrySnapshotTransform
+Transforming kotlin-stdlib-common-1.9.0.jar with ClasspathEntrySnapshotTransform
+Transforming kotlin-reflect-1.9.0.jar with ClasspathEntrySnapshotTransform
+Caching disabled for ClasspathEntrySnapshotTransform: /root/.gradle/wrapper/dists/gradle-8.3-bin/dxjbbhstwasg8cbags9q7cvli/gradle-8.3/lib/groovy-sql-3.0.17.jar because:
+  Build cache is disabled
+Caching disabled for ClasspathEntrySnapshotTransform: /root/.gradle/wrapper/dists/gradle-8.3-bin/dxjbbhstwasg8cbags9q7cvli/gradle-8.3/lib/groovy-nio-3.0.17.jar because:
+  Build cache is disabled
+Caching disabled for ClasspathEntrySnapshotTransform: /root/.gradle/wrapper/dists/gradle-8.3-bin/dxjbbhstwasg8cbags9q7cvli/gradle-8.3/lib/groovy-dateutil-3.0.17.jar because:
+  Build cache is disabled
+Transforming kotlin-stdlib-jdk7-1.9.0.jar with ClasspathEntrySnapshotTransform
+Transforming kotlin-stdlib-jdk8-1.9.0.jar with ClasspathEntrySnapshotTransform
+Caching disabled for ClasspathEntrySnapshotTransform: /root/.gradle/wrapper/dists/gradle-8.3-bin/dxjbbhstwasg8cbags9q7cvli/gradle-8.3/lib/groovy-3.0.17.jar because:
+  Build cache is disabled
+Caching disabled for ClasspathEntrySnapshotTransform: /root/.gradle/caches/8.3/generated-gradle-jars/gradle-api-8.3.jar because:
+  Build cache is disabled
+Transforming gradle-installation-beacon-8.3.jar with ClasspathEntrySnapshotTransform
+Caching disabled for ClasspathEntrySnapshotTransform: /root/.gradle/wrapper/dists/gradle-8.3-bin/dxjbbhstwasg8cbags9q7cvli/gradle-8.3/lib/groovy-templates-3.0.17.jar because:
+  Build cache is disabled
+Caching disabled for ClasspathEntrySnapshotTransform: /root/.gradle/wrapper/dists/gradle-8.3-bin/dxjbbhstwasg8cbags9q7cvli/gradle-8.3/lib/groovy-datetime-3.0.17.jar because:
+  Build cache is disabled
+Caching disabled for ClasspathEntrySnapshotTransform: /root/.gradle/wrapper/dists/gradle-8.3-bin/dxjbbhstwasg8cbags9q7cvli/gradle-8.3/lib/javaparser-core-3.17.0.jar because:
+  Build cache is disabled
+Caching disabled for ClasspathEntrySnapshotTransform: /root/.gradle/wrapper/dists/gradle-8.3-bin/dxjbbhstwasg8cbags9q7cvli/gradle-8.3/lib/groovy-console-3.0.17.jar because:
+  Build cache is disabled
+Caching disabled for ClasspathEntrySnapshotTransform: /root/.gradle/wrapper/dists/gradle-8.3-bin/dxjbbhstwasg8cbags9q7cvli/gradle-8.3/lib/groovy-test-3.0.17.jar because:
+  Build cache is disabled
+Caching disabled for ClasspathEntrySnapshotTransform: /root/.gradle/wrapper/dists/gradle-8.3-bin/dxjbbhstwasg8cbags9q7cvli/gradle-8.3/lib/groovy-ant-3.0.17.jar because:
+  Build cache is disabled
+Caching disabled for ClasspathEntrySnapshotTransform: /root/.gradle/wrapper/dists/gradle-8.3-bin/dxjbbhstwasg8cbags9q7cvli/gradle-8.3/lib/groovy-astbuilder-3.0.17.jar because:
+  Build cache is disabled
+Caching disabled for ClasspathEntrySnapshotTransform: /root/.gradle/wrapper/dists/gradle-8.3-bin/dxjbbhstwasg8cbags9q7cvli/gradle-8.3/lib/groovy-xml-3.0.17.jar because:
+  Build cache is disabled
+Transforming gradle-kotlin-dsl-extensions-8.3.jar with ClasspathEntrySnapshotTransform
+Caching disabled for ClasspathEntrySnapshotTransform: /root/.gradle/wrapper/dists/gradle-8.3-bin/dxjbbhstwasg8cbags9q7cvli/gradle-8.3/lib/kotlin-stdlib-common-1.9.0.jar because:
+  Build cache is disabled
+Transforming gradle-kotlin-dsl-8.3.jar with ClasspathEntrySnapshotTransform
+Caching disabled for ClasspathEntrySnapshotTransform: /root/.gradle/wrapper/dists/gradle-8.3-bin/dxjbbhstwasg8cbags9q7cvli/gradle-8.3/lib/groovy-json-3.0.17.jar because:
+  Build cache is disabled
+Caching disabled for ClasspathEntrySnapshotTransform: /root/.gradle/wrapper/dists/gradle-8.3-bin/dxjbbhstwasg8cbags9q7cvli/gradle-8.3/lib/kotlin-reflect-1.9.0.jar because:
+  Build cache is disabled
+Caching disabled for ClasspathEntrySnapshotTransform: /root/.gradle/wrapper/dists/gradle-8.3-bin/dxjbbhstwasg8cbags9q7cvli/gradle-8.3/lib/kotlin-stdlib-jdk8-1.9.0.jar because:
+  Build cache is disabled
+Transforming gradle-kotlin-dsl-tooling-models-8.3.jar with ClasspathEntrySnapshotTransform
+Caching disabled for ClasspathEntrySnapshotTransform: /root/.gradle/wrapper/dists/gradle-8.3-bin/dxjbbhstwasg8cbags9q7cvli/gradle-8.3/lib/kotlin-stdlib-1.9.0.jar because:
+  Build cache is disabled
+Skipping ClasspathEntrySnapshotTransform: /root/.gradle/wrapper/dists/gradle-8.3-bin/dxjbbhstwasg8cbags9q7cvli/gradle-8.3/lib/kotlin-stdlib-jdk8-1.9.0.jar as it is up-to-date.
+Skipping ClasspathEntrySnapshotTransform: /root/.gradle/wrapper/dists/gradle-8.3-bin/dxjbbhstwasg8cbags9q7cvli/gradle-8.3/lib/groovy-astbuilder-3.0.17.jar as it is up-to-date.
+Skipping ClasspathEntrySnapshotTransform: /root/.gradle/wrapper/dists/gradle-8.3-bin/dxjbbhstwasg8cbags9q7cvli/gradle-8.3/lib/groovy-json-3.0.17.jar as it is up-to-date.
+Skipping ClasspathEntrySnapshotTransform: /root/.gradle/wrapper/dists/gradle-8.3-bin/dxjbbhstwasg8cbags9q7cvli/gradle-8.3/lib/groovy-nio-3.0.17.jar as it is up-to-date.
+Caching disabled for ClasspathEntrySnapshotTransform: /root/.gradle/wrapper/dists/gradle-8.3-bin/dxjbbhstwasg8cbags9q7cvli/gradle-8.3/lib/gradle-installation-beacon-8.3.jar because:
+  Build cache is disabled
+Skipping ClasspathEntrySnapshotTransform: /root/.gradle/wrapper/dists/gradle-8.3-bin/dxjbbhstwasg8cbags9q7cvli/gradle-8.3/lib/groovy-sql-3.0.17.jar as it is up-to-date.
+Skipping ClasspathEntrySnapshotTransform: /root/.gradle/wrapper/dists/gradle-8.3-bin/dxjbbhstwasg8cbags9q7cvli/gradle-8.3/lib/groovy-datetime-3.0.17.jar as it is up-to-date.
+Caching disabled for ClasspathEntrySnapshotTransform: /root/.gradle/wrapper/dists/gradle-8.3-bin/dxjbbhstwasg8cbags9q7cvli/gradle-8.3/lib/kotlin-stdlib-jdk7-1.9.0.jar because:
+  Build cache is disabled
+Skipping ClasspathEntrySnapshotTransform: /root/.gradle/wrapper/dists/gradle-8.3-bin/dxjbbhstwasg8cbags9q7cvli/gradle-8.3/lib/groovy-dateutil-3.0.17.jar as it is up-to-date.
+Skipping ClasspathEntrySnapshotTransform: /root/.gradle/wrapper/dists/gradle-8.3-bin/dxjbbhstwasg8cbags9q7cvli/gradle-8.3/lib/groovy-xml-3.0.17.jar as it is up-to-date.
+Skipping ClasspathEntrySnapshotTransform: /root/.gradle/wrapper/dists/gradle-8.3-bin/dxjbbhstwasg8cbags9q7cvli/gradle-8.3/lib/kotlin-reflect-1.9.0.jar as it is up-to-date.
+Skipping ClasspathEntrySnapshotTransform: /root/.gradle/wrapper/dists/gradle-8.3-bin/dxjbbhstwasg8cbags9q7cvli/gradle-8.3/lib/kotlin-stdlib-common-1.9.0.jar as it is up-to-date.
+Skipping ClasspathEntrySnapshotTransform: /root/.gradle/wrapper/dists/gradle-8.3-bin/dxjbbhstwasg8cbags9q7cvli/gradle-8.3/lib/kotlin-stdlib-jdk7-1.9.0.jar as it is up-to-date.
+Skipping ClasspathEntrySnapshotTransform: /root/.gradle/wrapper/dists/gradle-8.3-bin/dxjbbhstwasg8cbags9q7cvli/gradle-8.3/lib/groovy-console-3.0.17.jar as it is up-to-date.
+Transforming kotlin-stdlib-jdk8-1.9.0.jar with ClasspathEntrySnapshotTransform
+Skipping ClasspathEntrySnapshotTransform: /root/.gradle/wrapper/dists/gradle-8.3-bin/dxjbbhstwasg8cbags9q7cvli/gradle-8.3/lib/groovy-templates-3.0.17.jar as it is up-to-date.
+Skipping ClasspathEntrySnapshotTransform: /root/.gradle/caches/8.3/generated-gradle-jars/gradle-api-8.3.jar as it is up-to-date.
+Skipping ClasspathEntrySnapshotTransform: /root/.gradle/wrapper/dists/gradle-8.3-bin/dxjbbhstwasg8cbags9q7cvli/gradle-8.3/lib/groovy-test-3.0.17.jar as it is up-to-date.
+Transforming kotlin-reflect-1.9.0.jar with ClasspathEntrySnapshotTransform
+Skipping ClasspathEntrySnapshotTransform: /root/.gradle/wrapper/dists/gradle-8.3-bin/dxjbbhstwasg8cbags9q7cvli/gradle-8.3/lib/gradle-installation-beacon-8.3.jar as it is up-to-date.
+Skipping ClasspathEntrySnapshotTransform: /root/.gradle/wrapper/dists/gradle-8.3-bin/dxjbbhstwasg8cbags9q7cvli/gradle-8.3/lib/javaparser-core-3.17.0.jar as it is up-to-date.
+Skipping ClasspathEntrySnapshotTransform: /root/.gradle/wrapper/dists/gradle-8.3-bin/dxjbbhstwasg8cbags9q7cvli/gradle-8.3/lib/groovy-ant-3.0.17.jar as it is up-to-date.
+Skipping ClasspathEntrySnapshotTransform: /root/.gradle/wrapper/dists/gradle-8.3-bin/dxjbbhstwasg8cbags9q7cvli/gradle-8.3/lib/kotlin-stdlib-1.9.0.jar as it is up-to-date.
+Transforming kotlin-stdlib-jdk7-1.9.0.jar with ClasspathEntrySnapshotTransform
+Skipping ClasspathEntrySnapshotTransform: /root/.gradle/wrapper/dists/gradle-8.3-bin/dxjbbhstwasg8cbags9q7cvli/gradle-8.3/lib/groovy-3.0.17.jar as it is up-to-date.
+Transforming kotlin-stdlib-1.9.0.jar with ClasspathEntrySnapshotTransform
+Transforming kotlin-stdlib-common-1.9.0.jar with ClasspathEntrySnapshotTransform
+Transforming annotations-13.0.jar with ClasspathEntrySnapshotTransform
+Caching disabled for ClasspathEntrySnapshotTransform: /root/.gradle/caches/8.3/generated-gradle-jars/gradle-kotlin-dsl-extensions-8.3.jar because:
+  Build cache is disabled
+Skipping ClasspathEntrySnapshotTransform: /root/.gradle/caches/8.3/generated-gradle-jars/gradle-kotlin-dsl-extensions-8.3.jar as it is up-to-date.
+Caching disabled for ClasspathEntrySnapshotTransform: /root/.gradle/wrapper/dists/gradle-8.3-bin/dxjbbhstwasg8cbags9q7cvli/gradle-8.3/lib/groovy-groovydoc-3.0.17.jar because:
+  Build cache is disabled
+Caching disabled for ClasspathEntrySnapshotTransform: /root/.gradle/caches/modules-2/files-2.1/org.jetbrains/annotations/13.0/919f0dfe192fb4e063e7dacadee7f8bb9a2672a9/annotations-13.0.jar because:
+  Build cache is disabled
+Caching disabled for ClasspathEntrySnapshotTransform: /root/.gradle/wrapper/dists/gradle-8.3-bin/dxjbbhstwasg8cbags9q7cvli/gradle-8.3/lib/gradle-kotlin-dsl-8.3.jar because:
+  Build cache is disabled
+Skipping ClasspathEntrySnapshotTransform: /root/.gradle/wrapper/dists/gradle-8.3-bin/dxjbbhstwasg8cbags9q7cvli/gradle-8.3/lib/groovy-groovydoc-3.0.17.jar as it is up-to-date.
+Skipping ClasspathEntrySnapshotTransform: /root/.gradle/caches/modules-2/files-2.1/org.jetbrains/annotations/13.0/919f0dfe192fb4e063e7dacadee7f8bb9a2672a9/annotations-13.0.jar as it is up-to-date.
+Skipping ClasspathEntrySnapshotTransform: /root/.gradle/wrapper/dists/gradle-8.3-bin/dxjbbhstwasg8cbags9q7cvli/gradle-8.3/lib/gradle-kotlin-dsl-8.3.jar as it is up-to-date.
+Caching disabled for ClasspathEntrySnapshotTransform: /root/.gradle/wrapper/dists/gradle-8.3-bin/dxjbbhstwasg8cbags9q7cvli/gradle-8.3/lib/gradle-kotlin-dsl-tooling-models-8.3.jar because:
+  Build cache is disabled
+Skipping ClasspathEntrySnapshotTransform: /root/.gradle/wrapper/dists/gradle-8.3-bin/dxjbbhstwasg8cbags9q7cvli/gradle-8.3/lib/gradle-kotlin-dsl-tooling-models-8.3.jar as it is up-to-date.
+Caching disabled for task ':buildSrc:compileKotlin' because:
+  Build cache is disabled
+Skipping task ':buildSrc:compileKotlin' as it is up-to-date.
+Resolve mutations for :buildSrc:compileJava (Thread[included builds,5,main]) started.
+:buildSrc:compileJava (Thread[included builds,5,main]) started.
+
+> Task :buildSrc:compileJava NO-SOURCE
+Skipping task ':buildSrc:compileJava' as it has no source files and no previous output files.
+Resolve mutations for :buildSrc:compileGroovy (Thread[included builds,5,main]) started.
+:buildSrc:compileGroovy (Thread[included builds,5,main]) started.
+
+> Task :buildSrc:compileGroovy NO-SOURCE
+Skipping task ':buildSrc:compileGroovy' as it has no source files and no previous output files.
+Resolve mutations for :buildSrc:pluginDescriptors (Thread[included builds,5,main]) started.
+:buildSrc:pluginDescriptors (Thread[included builds,5,main]) started.
+
+> Task :buildSrc:pluginDescriptors UP-TO-DATE
+Caching disabled for task ':buildSrc:pluginDescriptors' because:
+  Build cache is disabled
+Skipping task ':buildSrc:pluginDescriptors' as it is up-to-date.
+Resolve mutations for :buildSrc:processResources (Thread[included builds,5,main]) started.
+:buildSrc:processResources (Thread[included builds,5,main]) started.
+
+> Task :buildSrc:processResources UP-TO-DATE
+Caching disabled for task ':buildSrc:processResources' because:
+  Build cache is disabled
+Skipping task ':buildSrc:processResources' as it is up-to-date.
+Resolve mutations for :buildSrc:classes (Thread[included builds,5,main]) started.
+:buildSrc:classes (Thread[included builds,5,main]) started.
+
+> Task :buildSrc:classes UP-TO-DATE
+Skipping task ':buildSrc:classes' as it has no actions.
+Resolve mutations for :buildSrc:jar (Thread[included builds,5,main]) started.
+:buildSrc:jar (Thread[included builds,5,main]) started.
+
+> Task :buildSrc:jar UP-TO-DATE
+Caching disabled for task ':buildSrc:jar' because:
+  Build cache is disabled
+Skipping task ':buildSrc:jar' as it is up-to-date.
+
+> Configure project :
+Evaluating root project 'qihe' using build file '/root/qihe/build.gradle'.
+
+> Configure project :lambdav
+Evaluating project ':lambdav' using build file '/root/qihe/lambdav/build.gradle.kts'.
+Caching disabled for Kotlin DSL plugin specs accessors for classpath 'e8fb1aa5e40c9d52d107fd331dedabe7' because:
+  Build cache is disabled
+Skipping Kotlin DSL plugin specs accessors for classpath 'e8fb1aa5e40c9d52d107fd331dedabe7' as it is up-to-date.
+Caching disabled for Kotlin DSL script compilation (Project/TopLevel/stage1) because:
+  Build cache is disabled
+Skipping Kotlin DSL script compilation (Project/TopLevel/stage1) as it is up-to-date.
+The configuration :lambdav:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+The configuration :lambdav:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+The configuration :lambdav:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+The configuration :lambdav:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+Caching disabled for Kotlin DSL accessors for project ':lambdav' because:
+  Build cache is disabled
+Skipping Kotlin DSL accessors for project ':lambdav' as it is up-to-date.
+Caching disabled for Kotlin DSL script compilation (Project/TopLevel/stage2) because:
+  Build cache is disabled
+Skipping Kotlin DSL script compilation (Project/TopLevel/stage2) as it is up-to-date.
+
+> Configure project :util
+Evaluating project ':util' using build file '/root/qihe/util/build.gradle.kts'.
+Caching disabled for Kotlin DSL script compilation (Project/TopLevel/stage1) because:
+  Build cache is disabled
+Skipping Kotlin DSL script compilation (Project/TopLevel/stage1) as it is up-to-date.
+The configuration :util:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+The configuration :util:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+The configuration :util:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+The configuration :util:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+
+> Configure project :verilog
+Evaluating project ':verilog' using build file '/root/qihe/verilog/build.gradle.kts'.
+Caching disabled for Kotlin DSL script compilation (Project/TopLevel/stage1) because:
+  Build cache is disabled
+Skipping Kotlin DSL script compilation (Project/TopLevel/stage1) as it is up-to-date.
+The configuration :verilog:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+The configuration :verilog:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+The configuration :verilog:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+The configuration :verilog:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+Caching disabled for Kotlin DSL accessors for project ':verilog' because:
+  Build cache is disabled
+Skipping Kotlin DSL accessors for project ':verilog' as it is up-to-date.
+Caching disabled for Kotlin DSL script compilation (Project/TopLevel/stage2) because:
+  Build cache is disabled
+Skipping Kotlin DSL script compilation (Project/TopLevel/stage2) as it is up-to-date.
+All projects evaluated.
+Task path ':lambdav:slowTest' matched project ':lambdav'
+Task name matched 'slowTest'
+Selected primary task 'slowTest' from project :lambdav
+The configuration :lambdav:mainSourceElements is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+The configuration :verilog:mainSourceElements is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+The configuration :util:mainSourceElements is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+Tasks to be executed: [task ':lambdav:generateGrammarSource', task ':util:compileJava', task ':verilog:generateGrammarSource', task ':verilog:compileJava', task ':lambdav:compileJava', task ':lambdav:processResources', task ':lambdav:classes', task ':lambdav:generateTestGrammarSource', task ':lambdav:compileTestJava', task ':lambdav:processTestResources', task ':lambdav:testClasses', task ':util:processResources', task ':util:classes', task ':util:jar', task ':verilog:processResources', task ':verilog:classes', task ':verilog:jar', task ':lambdav:slowTest']
+Tasks that were excluded: []
+Resolve mutations for :lambdav:generateGrammarSource (Thread[Execution worker Thread 5,5,main]) started.
+Resolve mutations for :util:compileJava (Thread[Execution worker Thread 21,5,main]) started.
+Resolve mutations for :verilog:generateGrammarSource (Thread[Execution worker Thread 16,5,main]) started.
+:lambdav:generateGrammarSource (Thread[Execution worker Thread 5,5,main]) started.
+:verilog:generateGrammarSource (Thread[Execution worker Thread 16,5,main]) started.
+:util:compileJava (Thread[Execution worker Thread 21,5,main]) started.
+
+> Task :verilog:generateGrammarSource UP-TO-DATE
+Caching disabled for task ':verilog:generateGrammarSource' because:
+  Build cache is disabled
+Skipping task ':verilog:generateGrammarSource' as it is up-to-date.
+
+> Task :lambdav:generateGrammarSource UP-TO-DATE
+Caching disabled for task ':lambdav:generateGrammarSource' because:
+  Build cache is disabled
+Skipping task ':lambdav:generateGrammarSource' as it is up-to-date.
+Resolve mutations for :lambdav:processResources (Thread[Execution worker Thread 5,5,main]) started.
+Resolve mutations for :verilog:processResources (Thread[included builds,5,main]) started.
+:lambdav:processResources (Thread[Execution worker Thread 5,5,main]) started.
+:verilog:processResources (Thread[included builds,5,main]) started.
+
+> Task :util:compileJava UP-TO-DATE
+Caching disabled for task ':util:compileJava' because:
+  Build cache is disabled
+Skipping task ':util:compileJava' as it is up-to-date.
+No compile result for :util:compileJava
+work action resolve main (project :util) (Thread[Execution worker Thread 21,5,main]) started.
+Resolve mutations for :util:processResources (Thread[Execution worker Thread 21,5,main]) started.
+:util:processResources (Thread[Execution worker Thread 21,5,main]) started.
+
+> Task :lambdav:processResources NO-SOURCE
+Skipping task ':lambdav:processResources' as it has no source files and no previous output files.
+
+> Task :verilog:processResources NO-SOURCE
+Skipping task ':verilog:processResources' as it has no source files and no previous output files.
+Resolve mutations for :lambdav:generateTestGrammarSource (Thread[Execution worker Thread 15,5,main]) started.
+Resolve mutations for :verilog:compileJava (Thread[Execution worker Thread 5,5,main]) started.
+:lambdav:generateTestGrammarSource (Thread[Execution worker Thread 15,5,main]) started.
+
+> Task :util:processResources NO-SOURCE
+Skipping task ':util:processResources' as it has no source files and no previous output files.
+Resolve mutations for :util:classes (Thread[Execution worker Thread 21,5,main]) started.
+:util:classes (Thread[Execution worker Thread 21,5,main]) started.
+
+> Task :util:classes UP-TO-DATE
+Skipping task ':util:classes' as it has no actions.
+
+> Task :lambdav:generateTestGrammarSource NO-SOURCE
+Skipping task ':lambdav:generateTestGrammarSource' as it has no source files and no previous output files.
+Resolve mutations for :util:jar (Thread[Execution worker Thread 21,5,main]) started.
+:verilog:compileJava (Thread[Execution worker Thread 5,5,main]) started.
+Resolve mutations for :lambdav:processTestResources (Thread[Execution worker Thread 15,5,main]) started.
+:util:jar (Thread[Execution worker Thread 21,5,main]) started.
+:lambdav:processTestResources (Thread[Execution worker Thread 6,5,main]) started.
+
+> Task :util:jar UP-TO-DATE
+Caching disabled for task ':util:jar' because:
+  Build cache is disabled
+Skipping task ':util:jar' as it is up-to-date.
+work action resolve util.jar (project :util) (Thread[Execution worker Thread 21,5,main]) started.
+
+> Task :verilog:compileJava UP-TO-DATE
+Caching disabled for task ':verilog:compileJava' because:
+  Build cache is disabled
+Skipping task ':verilog:compileJava' as it is up-to-date.
+No compile result for :verilog:compileJava
+work action resolve main (project :verilog) (Thread[Execution worker Thread 5,5,main]) started.
+Resolve mutations for :verilog:classes (Thread[Execution worker Thread 5,5,main]) started.
+:verilog:classes (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :verilog:classes UP-TO-DATE
+Skipping task ':verilog:classes' as it has no actions.
+Resolve mutations for :verilog:jar (Thread[Execution worker Thread 5,5,main]) started.
+:verilog:jar (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :verilog:jar UP-TO-DATE
+Caching disabled for task ':verilog:jar' because:
+  Build cache is disabled
+Skipping task ':verilog:jar' as it is up-to-date.
+work action resolve verilog.jar (project :verilog) (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :lambdav:processTestResources UP-TO-DATE
+Caching disabled for task ':lambdav:processTestResources' because:
+  Build cache is disabled
+Skipping task ':lambdav:processTestResources' as it is up-to-date.
+Resolve mutations for :lambdav:compileJava (Thread[Execution worker Thread 6,5,main]) started.
+:lambdav:compileJava (Thread[Execution worker Thread 6,5,main]) started.
+
+> Task :lambdav:compileJava UP-TO-DATE
+Caching disabled for task ':lambdav:compileJava' because:
+  Build cache is disabled
+Skipping task ':lambdav:compileJava' as it is up-to-date.
+No compile result for :lambdav:compileJava
+Resolve mutations for :lambdav:classes (Thread[Execution worker Thread 6,5,main]) started.
+:lambdav:classes (Thread[Execution worker Thread 6,5,main]) started.
+
+> Task :lambdav:classes UP-TO-DATE
+Skipping task ':lambdav:classes' as it has no actions.
+Resolve mutations for :lambdav:compileTestJava (Thread[Execution worker Thread 6,5,main]) started.
+:lambdav:compileTestJava (Thread[Execution worker Thread 6,5,main]) started.
+
+> Task :lambdav:compileTestJava UP-TO-DATE
+Caching disabled for task ':lambdav:compileTestJava' because:
+  Build cache is disabled
+Skipping task ':lambdav:compileTestJava' as it is up-to-date.
+No compile result for :lambdav:compileTestJava
+Resolve mutations for :lambdav:testClasses (Thread[Execution worker Thread 6,5,main]) started.
+:lambdav:testClasses (Thread[Execution worker Thread 6,5,main]) started.
+
+> Task :lambdav:testClasses UP-TO-DATE
+Skipping task ':lambdav:testClasses' as it has no actions.
+Resolve mutations for :lambdav:slowTest (Thread[Execution worker Thread 6,5,main]) started.
+:lambdav:slowTest (Thread[Execution worker Thread 6,5,main]) started.
+Gradle Test Executor 1 started executing tests.
+
+> Task :lambdav:slowTest
+Caching disabled for task ':lambdav:slowTest' because:
+  Build cache is disabled
+Task ':lambdav:slowTest' is not up-to-date because:
+  Task.upToDateWhen is false.
+Starting process 'Gradle Test Executor 1'. Working directory: /root/qihe/lambdav Command: /usr/lib/jvm/java-17-amazon-corretto/bin/java -Dorg.gradle.internal.worker.tmpdir=/root/qihe/lambdav/build/tmp/slowTest/work -Dorg.gradle.native=false @/root/.gradle/.tmp/gradle-worker-classpath16393801450714482263txt -Xmx512m -Dfile.encoding=US-ASCII -Duser.country=US -Duser.language=en -Duser.variant -ea worker.org.gradle.process.internal.worker.GradleWorkerMain 'Gradle Test Executor 1'
+Successfully started process 'Gradle Test Executor 1'
+
+IVerilogTest > testAll() STANDARD_OUT
+    Testing cases under the folder: src/test/resources/testcases/verilog/iverilog
+
+IVerilogTest > testAll() STANDARD_ERROR
+    Warning: we only adopt the typical value in the min:typ:max expression.
+    Warning: we only adopt the typical value in the min:typ:max expression.
+
+IVerilogTest > testAll() STANDARD_OUT
+    always3.1.1K.v: passed
+    always3.1.1G.v: passed
+    always3.1.1E.v: passed
+    always3.1.1D.v: passed
+    always3.1.1H.v: passed
+    always3.1.4B.v: passed
+    always3.1.3F2.v: passed
+    always3.1.12B.v: passed
+    always3.1.3D2.v: passed
+    always3.1.1I.v: passed
+    always3.1.1F.v: passed
+    always3.1.3E2.v: passed
+    always3.1.12A.v: passed
+    always3.1.1J.v: passed
+    addsr.v: passed
+    always3.1.4A.v: passed
+    always3.1.3B2.v: passed
+    always3.1.12C.v: passed
+    always3.1.1C.v: passed
+    always3.1.11B.v: passed
+    always3.1.11A.v: passed
+
+IVerilogTest > testAll() STANDARD_ERROR
+    Warning: we only adopt the typical value in the min:typ:max expression.
+    Warning: we only adopt the typical value in the min:typ:max expression.
+
+IVerilogTest > testAll() STANDARD_OUT
+    always3.1.4G.v: passed
+    always3.1.4D.v: passed
+    always3.1.4C.v: passed
+    always3.1.4E.v: passed
+    always3.1.5E.v: passed
+    always3.1.4F.v: passed
+    always3.1.4I.v: passed
+    always3.1.5B.v: passed
+    always3.1.5D.v: passed
+    always3.1.5C.v: passed
+    always3.1.5F.v: passed
+    always3.1.4H.v: passed
+    always3.1.7D.v: passed
+    always3.1.5A.v: passed
+    always3.1.7A.v: passed
+    always3.1.7B.v: passed
+    addwide.v: passed
+    always3.1.7C.v: passed
+    always3.1.6B.v: passed
+    always3.1.6A.v: passed
+    always3.1.6D.v: passed
+    assign3.2A.v: passed
+    assign3.2C.v: passed
+    always3.1.9D.v: passed
+    assign_add.v: passed
+    andnot1.v: passed
+    assign_delay.v: passed
+    always3.1.8A.v: passed
+    assign_mem1.v: passed
+    always3.1.9C.v: passed
+    array6.v: passed
+    assign3.2D.v: passed
+    assign_deassign_pv.v: failed
+    assign_neq.v: passed
+    array_word_width2.v: passed
+    assign_le.v: passed
+    always3.1.6C.v: passed
+    assign_deq.v: passed
+    assign_mem2.v: passed
+    assign3.2B.v: passed
+    attrib05_port_conn.v: passed
+    attrib.v: passed
+    assign_ge.v: passed
+    assign_nb1.v: passed
+    bitwidth.v: passed
+    attrib01_module.v: passed
+    attrib06_operator_suffix.v: passed
+    block_only_with_var_def.v: passed
+    assign3.2E.v: passed
+    bitwidth2.v: passed
+    bnot.v: passed
+    assign_nb2.v: passed
+    attrib03_parameter.v: passed
+    attrib09_case.v: passed
+    attrib02_port_decl.v: passed
+    br935.v: passed
+    attrib08_mod_inst.v: passed
+    attrib07_func_call.v: passed
+    br919.v: passed
+    attrib04_net_var.v: passed
+    array_select.v: passed
+    br1019.v: passed
+    br961.v: passed
+    br968.v: passed
+    br948.v: passed
+    blankport.v: passed
+    br1027.v: passed
+    br965.v: passed
+    br999.v: passed
+    br_gh13.v: passed
+    br946.v: passed
+    br967.v: passed
+    br605a.v: passed
+    br_gh14.v: passed
+    br_gh15.v: passed
+    br605b.v: passed
+    br990.v: passed
+    br1001.v: other exception
+    br971.v: passed
+    br972.v: passed
+    arith-unknown.v: passed
+    br931.v: passed
+    br_gh19.v: passed
+    br_gh18.v: passed
+    br_gh19b.v: passed
+    br_gh19a.v: passed
+    br991a.v: failed
+    br_gh12.v: passed
+    br_gh103.v: passed
+    br_gh28.v: passed
+    br_gh277a.v: passed
+    br_gh37.v: passed
+    br_gh515.v: passed
+    br_gh283a.v: passed
+    br_gh508b.v: passed
+    br_gh199b.v: passed
+    br_gh199a.v: passed
+    br_gh30.v: passed
+    br_gh7.v: passed
+    br_gh283c.v: passed
+    br_gh283b.v: passed
+    br_gh99d.v: passed
+    br_gh99b.v: passed
+    br_gh9.v: passed
+    br_gh99a.v: passed
+    br_gh99f.v: passed
+    br_gh22.v: passed
+    br_gh6.v: passed
+    br_gh99h.v: passed
+    br_gh632.v: passed
+    br_gh8.v: passed
+    br_gh99g.v: passed
+    br_gh99l.v: passed
+    br_gh99p.v: passed
+    br_gh99q.v: passed
+    br_gh99m.v: passed
+    ca_pow_synth.v: passed
+    br_gh99r.v: passed
+    br_gh99i.v: passed
+    ca_pow_unsigned.v: passed
+    br_gh99o.v: passed
+    ca_force.v: passed
+    bufif.v: other exception
+    br_gh244b.v: passed
+    casex3.9B.v: passed
+    casez3.10A.v: passed
+    casez3.10C.v: passed
+    casex3.9A.v: passed
+    casez3.10B.v: passed
+    casex3.9D.v: passed
+    case3.8A.v: passed
+    casex3.9E.v: passed
+    comp1001_fail5.v: passed
+    case3.8C.v: passed
+    casex3.9C.v: passed
+    cmpi.v: passed
+    comp1001_fail3.v: passed
+    comp1001_fail4.v: passed
+    cond_band.v: passed
+    cond_wide.v: passed
+    concat_zero_wid_fail2.v: passed
+    casez3.10D.v: passed
+    casez3.10E.v: passed
+    concat4.v: passed
+
+IVerilogTest > testAll() STANDARD_ERROR
+    Warning: we approximate the automatic task as a static one, there may be reference issues
+
+IVerilogTest > testAll() STANDARD_OUT
+    case3.8B.v: passed
+    cond_wide2.v: passed
+    constadd3.v: passed
+    constadd2.v: passed
+    case3.8D.v: passed
+    br_mw20171108.v: passed
+    attrib_expr.v: passed
+    contrib8.4.v: passed
+    const3.v: passed
+    const2.v: passed
+    con_tri.v: passed
+    const.v: passed
+    dangling_port.v: passed
+    constmult.v: passed
+    decl_assign1.v: passed
+    constadd.v: passed
+    br_gh621.v: passed
+    consttern.v: passed
+    br_gh244a.v: passed
+    cprop.v: passed
+    contrib8.1.v: passed
+    delay3.v: passed
+    delay_assign_nb2.v: passed
+    contrib8.5.v: passed
+    delay5.v: passed
+    delay_assign_nb.v: passed
+    delayed_comp_reduct.v: passed
+    delay4.v: passed
+    disable_fork.v: passed
+    event2.v: passed
+    defparam.v: passed
+    defparam3.5.v: passed
+
+IVerilogTest > testAll() STANDARD_ERROR
+    Warning: implicit declaration of c
+
+IVerilogTest > testAll() STANDARD_OUT
+    delay2.v: passed
+    deassign3.4A.v: passed
+    disable3.6A.v: passed
+    escape1.v: passed
+    dff1.v: passed
+    eq.v: passed
+    event_list2.v: passed
+    force3.17A.v: passed
+    disable3.6B.v: passed
+    disable_cleanup.v: passed
+    force3.17B.v: passed
+    event_list.v: passed
+    event3.15.v: passed
+    force1.v: failed
+    for3.16A.v: passed
+    contrib8.2.v: passed
+    force_lval_part.v: failed
+    function2.v: passed
+    fork1.v: passed
+    extend.v: passed
+    force2.v: failed
+    force3.17C.v: passed
+    function3.11B.v: passed
+    disblock.v: passed
+    fork3.19A.v: passed
+    function_exp.v: passed
+    force_release_wire8_pv.v: passed
+    function3.11C.v: passed
+    function6.v: passed
+    fork3.19B.v: passed
+    function3.11D.v: passed
+    complex_lidx.v: passed
+    force_release_reg_pv.v: passed
+    galan.v: passed
+    force_release_wire_pv.v: passed
+    function3.11F.v: passed
+    function3.v: passed
+    fr47.v: passed
+    gate_connect1.v: other exception
+    gen_case_opt1.v: passed
+    gen_case_opt3.v: passed
+    gen_case_opt2.v: passed
+    generate_case3.v: passed
+    hello1.v: passed
+    hierspace.v: passed
+    generate_case2.v: passed
+    generate_case.v: passed
+    ga_mod2.v: passed
+    idiv2.v: passed
+    ifdef1.v: passed
+    concat3.v: passed
+    inout2.v: passed
+    inout3.v: passed
+    idiv1.v: passed
+    integer1lt.v: passed
+    inout4.v: passed
+    integer3gt.v: passed
+    integer2le.v: passed
+    integer4ge.v: passed
+    integer5.v: passed
+    landor1.v: passed
+    inout.v: passed
+    genvar_scopes.v: passed
+    ldelay2.v: passed
+    ldelay1.v: failed
+    lh_catadd.v: passed
+    lh_memcat2.v: passed
+    lh_memcat3.v: passed
+    lh_varindx2.v: passed
+    lh_varindx.v: passed
+    credence20041209.v: passed
+    lh_varindx5.v: passed
+    ga_nand.v: passed
+    memassign.v: passed
+    meminit.v: passed
+    meminit2.v: passed
+    lh_varindx4.v: passed
+    mhead_task.v: passed
+    memref.v: passed
+    mem2port.v: passed
+    module3.12B.v: passed
+    module3.12A.v: passed
+    ga_xnor.v: passed
+    module_nonansi_time2.v: passed
+    module_nonansi_time1.v: passed
+    ga_xor.v: passed
+    ga_nor.v: passed
+    module_nonansi_vec2.v: passed
+    ga_or.v: passed
+    module_nonansi_vec1.v: passed
+    module_output_port_var1.v: passed
+    modulus2.v: passed
+    ga_and.v: passed
+    nb_assign.v: passed
+    modulus.v: passed
+    muxtest.v: passed
+    mult1.v: passed
+    param_and.v: passed
+    param_add.v: passed
+    param_and2.v: passed
+    param_binv.v: passed
+    param_band.v: passed
+    nblkorder.v: passed
+    param_bor.v: passed
+    param_concat.v: passed
+    negative_genvar.v: passed
+    p_monta.v: passed
+    param_expr.v: passed
+    param_eq3.v: passed
+    param_select.v: passed
+    param_mod.v: passed
+    param_string.v: passed
+    param_test4.v: passed
+    param_tern2.v: passed
+    nb_delay.v: passed
+    mixed_width_case.v: passed
+    param_select2.v: passed
+    pca1.v: passed
+    posedge.v: passed
+    port-test6.v: passed
+    param_select3.v: passed
+    param_tern.v: passed
+    patch1268.v: passed
+    port-test5.v: passed
+    pow-proc.v: passed
+    land2.v: passed
+    pow-const.v: passed
+    br955.v: passed
+    pow-ca.v: passed
+    pr1022.v: passed
+    pow_signed.v: passed
+    land3.v: passed
+    pow_unsigned.v: passed
+    pr1024.v: passed
+    pr1072.v: passed
+    pr1115.v: passed
+    pr136.v: passed
+    modparam.v: passed
+    pr142.v: passed
+    pr1380261.v: passed
+    pr1367855.v: passed
+
+IVerilogTest > testAll() STANDARD_ERROR
+    Warning: implicit declaration of tmp
+
+IVerilogTest > testAll() STANDARD_OUT
+    pr1421777.v: passed
+    pr1449749a.v: passed
+    pr1101.v: passed
+    pr1455873.v: passed
+    pr1465769.v: passed
+    pr1474316.v: passed
+    pr1474318.v: passed
+    pr1478121.v: passed
+    pr1478988.v: passed
+    pr1474283.v: passed
+    pr1444055.v: passed
+    pr1477190.v: passed
+    pr1489568.v: passed
+    pr1353345b.v: passed
+    pr1353345.v: passed
+    pr1087.v: passed
+    memidx.v: passed
+    pr1561597.v: passed
+    pr1489570.v: passed
+    pr1530426.v: passed
+    pr1508882.v: passed
+    pr1491355.v: passed
+    pr1522570.v: passed
+    pr1570635b.v: passed
+    pr1510724.v: passed
+    pr1515168.v: passed
+    pr1601896.v: passed
+    pr1601898.v: passed
+    pr1565699b.v: passed
+    pr1570451.v: passed
+    pr1603918.v: passed
+    pr1565544.v: passed
+    pr1612693.v: passed
+    pr1625912.v: passed
+    pr1581580.v: passed
+    pr1570635.v: passed
+    pr1650842.v: passed
+    pr1657307.v: passed
+    pr1637208.v: passed
+    pr1690058.v: passed
+    pr1675789b.v: passed
+    pr1675789.v: passed
+    pr1691709.v: passed
+
+IVerilogTest > testAll() STANDARD_ERROR
+    Warning: implicit declaration of w
+
+IVerilogTest > testAll() STANDARD_OUT
+    pr1693890.v: passed
+    pr1693921.v: passed
+    pr1694413.v: passed
+    pr1691599b.v: passed
+    pr1695322.v: passed
+    pr1694427.v: passed
+    pr1701921.v: passed
+    pr1697732.v: passed
+    pr1695334.v: passed
+    pr1703346.v: passed
+    pr1697250.v: passed
+    pr1717361.v: passed
+    pr1735822.v: passed
+    array7.v: passed
+
+IVerilogTest > testAll() STANDARD_ERROR
+    Warning: implicit conversion of port DataExprView[data=test.U1.out]
+
+IVerilogTest > testAll() STANDARD_OUT
+    pr1752353.v: passed
+    pr1745005.v: passed
+    pr1776485.v: passed
+    pr1777103.v: other exception
+    pr1746401.v: passed
+    pr1704726b.v: passed
+    pr1740476b.v: passed
+    pr1794362.v: passed
+    pr1784984.v: passed
+    pr1787423c.v: passed
+    pr1662508.v: failed
+    pr1755629.v: passed
+    pr1832097a.v: failed
+    pr1812297.v: passed
+    pr1570451b.v: failed
+    pr1832097b.v: failed
+    pr1869772.v: passed
+    many_drivers.v: passed
+    pr1877740.v: passed
+    pr1868792.v: passed
+    pr1869781.v: passed
+    pr1892959.v: passed
+    pr1869769.v: passed
+    pr1879226.v: passed
+    pr1907192.v: passed
+    pr1903520.v: passed
+    pr1875866.v: passed
+    pr1868991a.v: passed
+    pr1901125.v: passed
+    pr1903324.v: passed
+    pr1913918b.v: other exception
+    pr1913918c.v: passed
+    pr1916261.v: passed
+    pr1878909.v: passed
+    mult16.v: passed
+    pr1912843.v: passed
+    pr1875866b.v: passed
+    pr1924845.v: passed
+    pr1913918a.v: passed
+    pr1946411.v: passed
+    pr1925356.v: passed
+    pr1939165.v: passed
+    pr1950282.v: passed
+    pr1948110.v: passed
+    pr1932444.v: passed
+    pr1913937.v: passed
+    pr1983762.v: passed
+    pr1958801.v: passed
+    pr1990164.v: passed
+    pr1992244.v: passed
+    pr1988310.v: passed
+    pr1948342.v: passed
+    ga_mod.v: passed
+    pr1960625.v: passed
+    pr2014673.v: passed
+    pr1988302.v: passed
+    pr2013758.v: passed
+    pr1992729.v: passed
+    pr2018305.v: passed
+    pr2011429.v: passed
+    pr2036953.v: passed
+    pr1956211.v: failed
+    pr2076425.v: passed
+    pr2018235b.v: passed
+    pr2030767.v: passed
+    pr2085984.v: passed
+    pr2076363.v: passed
+    pr2015466.v: passed
+    pr2043324.v: passed
+    pr2138979.v: passed
+    pr2117473.v: passed
+    pr2148401.v: passed
+    pr2146620c.v: passed
+    pr2181249.v: passed
+    pr2190323.v: passed
+    pr2201909.v: passed
+    pr2117488.v: passed
+    pr2208681.v: passed
+    pr2166188.v: passed
+    pr2202846b.v: passed
+
+IVerilogTest > testAll() STANDARD_ERROR
+    Warning: implicit conversion of port DataExprView[data=top.lwr.lrtn]
+    Warning: implicit conversion of port DataExprView[data=top.slwr.lrtn]
+
+IVerilogTest > testAll() STANDARD_OUT
+    pr2109179.v: passed
+    pr2202846a.v: passed
+
+IVerilogTest > testAll() STANDARD_ERROR
+    Warning: implicit conversion of port DataExprView[data=top.lwr.lrtn]
+    Warning: implicit conversion of port DataExprView[data=top.slwr.lrtn]
+
+IVerilogTest > testAll() STANDARD_OUT
+    pr2018235a.v: passed
+    pr2121536b.v: passed
+    pr2233180.v: passed
+    pr2121536.v: passed
+
+IVerilogTest > testAll() STANDARD_ERROR
+    Warning: implicit conversion of port DataExprView[data=t.a]
+    Warning: implicit conversion of port DataExprView[data=t.dut.b]
+
+IVerilogTest > testAll() STANDARD_OUT
+    pr2219441b.v: passed
+    pr2224949.v: passed
+    pr2201909b.v: passed
+    pr2233192.v: passed
+    pr2270035.v: passed
+    pr2038048.v: passed
+    pr2233192c.v: passed
+
+IVerilogTest > testAll() STANDARD_ERROR
+    Warning: we approximate the automatic function as a static one, there may be reference issues
+
+IVerilogTest > testAll() STANDARD_OUT
+    pr2233180b.v: passed
+    pr2219441.v: passed
+    pr2276163.v: passed
+    pr2281479.v: passed
+    pr2306259.v: passed
+    pr2233192b.v: passed
+    pr2305307.v: passed
+    pr2305307b.v: passed
+    pr2305307c.v: passed
+    pr2352834.v: passed
+    pr2425055a.v: passed
+    pr2425055b.v: passed
+    pr2355304.v: passed
+    pr2425055c.v: passed
+    pr2355304b.v: passed
+    pr2233180c.v: passed
+    pr2428890.v: passed
+    pr2428890b.v: passed
+    pr2450244.v: passed
+    pr2503208.v: passed
+    pr2470181b.v: failed
+    pr2459681.v: passed
+    ga_mod1.v: passed
+    genloop.v: passed
+    pr2395835.v: passed
+    pr2597278.v: failed
+    pr2470181a.v: passed
+    pr2721213.v: passed
+    pr2673846.v: passed
+    pr2358264.v: passed
+    pr2350934b.v: passed
+    pr2688910.v: passed
+    pr2722330a.v: passed
+    pr2715547.v: passed
+    pr2723712.v: passed
+    pr2350988.v: passed
+    pr2790236.v: passed
+    pr2722330b.v: passed
+    pr2350934.v: passed
+    pr2593733.v: passed
+    pr2818823.v: passed
+    br_gh330.v: passed
+    pr273.v: passed
+    pr2842185.v: passed
+    pr2533175.v: passed
+    pr2823711.v: passed
+    pr2890322.v: passed
+    pr2801134.v: passed
+    pr2885048.v: passed
+    pr2788686.v: passed
+    pr2865563.v: passed
+    pr2909555.v: passed
+    pr2605006.v: passed
+    pr2913416.v: passed
+    pr2909414.v: passed
+    pr2901556.v: passed
+    pr2913404.v: passed
+    pr2837451.v: passed
+    pr2849783.v: passed
+    pr2909386b.v: passed
+
+IVerilogTest > testAll() STANDARD_ERROR
+    Warning: we approximate the automatic task as a static one, there may be reference issues
+
+IVerilogTest > testAll() STANDARD_OUT
+    pr2913438a.v: passed
+    pr2929913.v: passed
+    pr2922063.v: passed
+    pr2909386a.v: passed
+    pr2913438b.v: passed
+    pr2973532.v: passed
+    pr2969724.v: passed
+    pr2918095.v: passed
+    pr2974294.v: passed
+    pr2951657.v: passed
+    pr2974051.v: passed
+    pr2943394.v: failed
+    pr2991457b.v: passed
+    pr2991457.v: passed
+    pr2998515.v: passed
+    pr2986528.v: passed
+    pr3024131.v: passed
+    pr304.v: passed
+    pr3044843.v: passed
+    pr3064511.v: passed
+    pr307.v: passed
+    pr2985542.v: passed
+    pr2922063a.v: passed
+    pr2974216.v: passed
+    pr2922063b.v: passed
+    pr2974216b.v: passed
+    pr312.v: passed
+    pr3190948.v: passed
+    pr3077640.v: passed
+    pr3104254.v: passed
+    pr3292735.v: passed
+    pr3197861.v: passed
+    pr3437290a.v: passed
+    pr3197917.v: passed
+    pr3011327.v: passed
+    pr3437290c.v: passed
+    pr307a.v: passed
+    pr3022502.v: passed
+    pr3368642.v: passed
+    pr3563412.v: passed
+    pr3465541.v: passed
+    pr508.v: passed
+    pr3561350.v: passed
+    pr3534422.v: passed
+    pr445.v: passed
+    pr509.v: passed
+    pr578.v: passed
+    pr585.v: passed
+    pr3582052.v: passed
+    pr602.v: passed
+    pr3557493.v: passed
+    pr3592746.v: passed
+    pr675.v: passed
+    pr699.v: passed
+    pr699b.v: passed
+    pr678.v: passed
+    pr708.v: passed
+    pr718.v: passed
+    pr564.v: passed
+    pr617.v: passed
+    pr710.v: passed
+    pr2835632b.v: passed
+    pr757.v: passed
+    pr735.v: passed
+    pr748.v: passed
+    pr823.v: passed
+    pr3527022.v: passed
+    pr722.v: passed
+    pr841.v: passed
+    pr848.v: passed
+    pr856.v: passed
+    pr872.v: passed
+    pr859.v: passed
+    pr941.v: passed
+    pr842.v: passed
+    pr973.v: passed
+    pr990.v: passed
+    pr978.v: passed
+    prng.v: passed
+    ptest002.v: passed
+    pr734.v: passed
+    ptest003.v: passed
+    ptest005.v: passed
+    pr860.v: passed
+    pr772.v: passed
+    ptest006.v: passed
+    pr810.v: passed
+    ptest004.v: passed
+    ptest008.v: passed
+    ptest007.v: passed
+    ptest010.v: passed
+    ptest009.v: passed
+    pr511.v: passed
+    real.v: passed
+    ptest011.v: passed
+    ptest001.v: passed
+    qmark5.v: passed
+    qmark3.v: passed
+    real10.v: passed
+    real2.v: passed
+    qmark.v: passed
+    real3.v: passed
+    real6.v: passed
+    real_array_store_after_cmp.v: passed
+    real7.v: passed
+    qmark6.v: passed
+    repeat2.v: passed
+    ram16x1.v: passed
+    repl_zero_wid_pass.v: passed
+    repeat_expr_probe.v: passed
+    rptconcat.v: passed
+    sched1.v: passed
+    rl_pow.v: passed
+    real_reg_force_rel.v: passed
+    sched2.v: passed
+    schedule.v: passed
+    real_force_rel.v: passed
+
+IVerilogTest > testAll() STANDARD_ERROR
+    Warning: implicit declaration of fake
+
+IVerilogTest > testAll() STANDARD_OUT
+    real9.v: passed
+    scope1.v: passed
+    real_assign_deassign.v: passed
+    scope2.v: passed
+    qmark1.v: passed
+    scope5.v: passed
+    rop.v: passed
+    sdw_always1.v: passed
+    sdw_always2.v: passed
+    sdw_dsbl.v: failed
+    sdw_function1.v: passed
+    sdw_function2.v: passed
+    sdw_always3.v: passed
+    pr2722339a.v: passed
+    sdw_assign.v: passed
+    sdw_function4.v: passed
+    sdw_force.v: failed
+    sdw_function3.v: passed
+    sdw_array.v: passed
+    sdw_function5.v: passed
+    sdw_stmt002.v: passed
+    sdw_release.v: passed
+    select.v: passed
+    sdw_task1.v: passed
+    sdw_task2.v: passed
+    sdw_param2.v: passed
+    sdw_int.v: passed
+    sdw_param1.v: passed
+    select2.v: passed
+    select4.v: passed
+    select5.v: passed
+    select8.v: passed
+    select7.v: passed
+    sdw_lvalconcat.v: passed
+    shellho1.v: passed
+    select6.v: passed
+    signed1.v: passed
+    shift_pad.v: passed
+    signed2.v: passed
+    signed13.v: passed
+    signed11.v: passed
+    shift2.v: passed
+    signed5.v: passed
+    pr587.v: passed
+    signed6.v: passed
+    signed_part.v: passed
+    sdw_instmod2.v: passed
+    signed7.v: passed
+    string1.v: passed
+    stask_parm1.v: passed
+    shift4.v: passed
+    stask_sens_null_arg.v: passed
+    string2.v: passed
+    signed9.v: passed
+    string3.v: passed
+    task3.14A.v: passed
+
+IVerilogTest > testAll() STANDARD_ERROR
+    Warning: implicit conversion of port SelectExprView[type=ub8, baseExpr=DataExprView[data=test_mult.b], selector=PartSelector[msb=7, lsb=0]]
+
+IVerilogTest > testAll() STANDARD_OUT
+    select_padding.v: passed
+
+IVerilogTest > testAll() STANDARD_ERROR
+    Warning: implicit conversion of port DataExprView[data=test_mult.dut.p]
+
+IVerilogTest > testAll() STANDARD_OUT
+    shift3.v: passed
+    sdw_instmod1.v: passed
+    task3.14C.v: passed
+    task_bypath.v: passed
+    task_inpad.v: passed
+    signed3.v: passed
+    signed_equality.v: passed
+    task3.14B.v: passed
+    task3.14E.v: passed
+    task3.14D.v: passed
+    task_iotypes.v: passed
+    task_nonansi_vec2.v: passed
+    task_noop.v: passed
+    task_nonansi_real2.v: passed
+    task3.14F.v: passed
+    task_nonansi_vec1.v: passed
+    tern4.v: passed
+    task_port_size.v: passed
+    task_omemw2.v: passed
+    tern6.v: passed
+    task_nonansi_real1.v: passed
+    task_scope.v: passed
+    task_iotypes2.v: passed
+    tern10.v: passed
+    tern1.v: passed
+    talu.v: passed
+    tern7.v: passed
+    tern9.v: passed
+    timescale2.v: passed
+    time4.v: passed
+    pr2722339b.v: passed
+    time8.v: passed
+    types1.v: passed
+    time1.v: passed
+    unary_and.v: passed
+    triand.v: passed
+    time3.v: passed
+    time2.v: passed
+    tri2.v: passed
+    unary_lnot2.v: passed
+    unary_minus.v: passed
+    trior.v: passed
+    unary_lnot1.v: passed
+    unary_minus2.v: passed
+    unary_lnot3.v: passed
+    unary_nand2.v: passed
+    unary_minus1.v: passed
+    unary_minus4.v: passed
+    task_mem.v: passed
+    unary_not.v: passed
+    unary_nor2.v: passed
+    unary_xnor1.v: passed
+    unary_xnor2.v: passed
+    unary_nand.v: passed
+    unary_xor.v: passed
+    uwire.v: passed
+    uwire2.v: passed
+    test_notif0.v: passed
+    unary_or.v: passed
+    unary_nor.v: passed
+    varlsfht1.v: passed
+    varlsfht.v: passed
+    test_notif1.v: passed
+    wait1.v: passed
+    varlsfht2.v: passed
+    varrshft.v: passed
+    wait2.v: passed
+    wireeq.v: passed
+    varrshft1.v: passed
+    wildsense.v: passed
+    wireland.v: passed
+    varrshft2.v: passed
+    wirege.v: passed
+    test_bufif1.v: passed
+    unary_minus3.v: passed
+    wildsense2.v: passed
+    undefined_shift.v: failed
+    zero_repl.v: passed
+    vardly.v: failed
+    wirele.v: passed
+    test_bufif0.v: passed
+    wiresr.v: passed
+    br_gh162.v: passed
+    wireadd1.v: passed
+    wiremod1.v: passed
+    wiresl.v: passed
+    wiresub1.v: passed
+    wirexor1.v: passed
+    xnor_test.v: passed
+    pr3409749.v: passed
+    mult2.v: passed
+    signed8.v: passed
+    pr1695309.v: passed
+    pow_ca_unsigned.v: passed
+    pow_ca_signed.v: passed
+    Report 817 results collected from totally 823 test cases:
+    #Passed: 794
+    #Failed: 18
+    #Timeout: 0
+    #Unsupported: 0
+    #Exception caught: 5
+    #Assertion failed: 0
+
+    Following cases fail due to known reasons:
+    bufif.v: port-coersion-output-read
+    ldelay1.v: initial-delay
+    pr1777103.v: port-coersion-output-read
+    sdw_dsbl.v: race-order
+    undefined_shift.v: race-other
+    pr1956211.v: race-start
+    br1001.v: port-coersion
+    pr1570451b.v: race-start
+    gate_connect1.v: port-coersion
+    assign_deassign_pv.v: out-of-scope-pca
+    pr2597278.v: race-start
+    br991a.v: race-other
+    vardly.v: race-order
+    force_lval_part.v: out-of-scope-pca
+    pr1913918b.v: port-coersion-output-read
+    pr1832097a.v: out-of-scope-pca
+    pr1832097b.v: out-of-scope-pca
+    pr2470181b.v: race-start
+    pr2943394.v: out-of-scope-pca
+    force2.v: out-of-scope-pca
+    force1.v: out-of-scope-pca
+    sdw_force.v: out-of-scope-pca
+    pr1662508.v: race-other
+
+Gradle Test Executor 1 finished executing tests.
+
+> Task :lambdav:slowTest
+Finished generating test XML results (0.007 secs) into: /root/qihe/lambdav/build/test-results/slowTest
+Generating HTML test report...
+Finished generating test html results (0.013 secs) into: /root/qihe/lambdav/build/reports/tests/slowTest
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.3/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 48s
+19 actionable tasks: 1 executed, 18 up-to-date
+Some of the file system contents retained in the virtual file system are on file systems that Gradle doesn't support watching. The relevant state was discarded to ensure changes to these locations are properly detected. You can override this by explicitly enabling file system watching.
+VCS Checkout Cache (/root/qihe/.gradle/vcs-1) removing files not accessed on or after Mon Aug 03 07:07:14 GMT 2026.
+VCS Checkout Cache (/root/qihe/.gradle/vcs-1) cleanup deleted 0 files/directories.
+VCS Checkout Cache (/root/qihe/.gradle/vcs-1) cleaned up in 0.0 secs.
+dependencies-accessors (/root/qihe/.gradle/8.3/dependencies-accessors) removing files not accessed on or after Mon Aug 03 07:06:27 GMT 2026.
+dependencies-accessors (/root/qihe/.gradle/8.3/dependencies-accessors) cleanup deleted 0 files/directories.
+dependencies-accessors (/root/qihe/.gradle/8.3/dependencies-accessors) cleaned up in 0.0 secs.

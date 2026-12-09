@@ -1,0 +1,35 @@
+    Report 817 results collected from totally 823 test cases:
+    #Passed: 794
+    #Failed: 18
+    #Timeout: 0
+    #Unsupported: 0
+    #Exception caught: 5
+    #Assertion failed: 0
+
+    Following cases fail due to known reasons:
+    bufif.v: port-coersion-output-read
+    ldelay1.v: initial-delay
+    pr1777103.v: port-coersion-output-read
+    sdw_dsbl.v: race-order
+    undefined_shift.v: race-other
+    pr1956211.v: race-start
+    br1001.v: port-coersion
+    pr1570451b.v: race-start
+    gate_connect1.v: port-coersion
+    assign_deassign_pv.v: out-of-scope-pca
+    pr2597278.v: race-start
+    br991a.v: race-other
+    vardly.v: race-order
+    force_lval_part.v: out-of-scope-pca
+    pr1913918b.v: port-coersion-output-read
+    pr1832097a.v: out-of-scope-pca
+    pr1832097b.v: out-of-scope-pca
+    pr2470181b.v: race-start
+    pr2943394.v: out-of-scope-pca
+    force2.v: out-of-scope-pca
+    force1.v: out-of-scope-pca
+    sdw_force.v: out-of-scope-pca
+    pr1662508.v: race-other
+
+Gradle Test Executor 1 finished executing tests.
+

@@ -1,0 +1,22 @@
+# Build data. Every path here is produced by a command in README.md and is
+# safe to delete.
+
+## sv2vs -- ./scripts/cmake.sh && ./scripts/compile.sh
+sv2vs/build/
+
+## sv2vs corpora -- not shipped; the corpus layers read a symlink here
+## (artefact/loow/corpus is one). See sv2vs/docs/testing.md.
+sv2vs/testcases
+sv2vs/realworld
+
+## bmc_nuxmv -- cargo build --release
+bmc_nuxmv/target/
+
+## artefact -- ./setup.sh && ./run-all.sh
+artefact/bin/
+artefact/results/
+
+## editor & OS
+*.swp
+*~
+.DS_Store

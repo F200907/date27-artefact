@@ -1,0 +1,823 @@
+always3.1.12B.v	NO-XLATE	-	-	-	11	`fork ... join` (#27:8)
+always3.1.1C.v	NO-XLATE	-	-	-	11	intra-assignment timing control (#40:8)
+always3.1.12A.v	NO-XLATE	-	-	-	12	`fork ... join` (#27:8)
+always3.1.12C.v	NO-XLATE	-	-	-	14	`fork ... join` (#27:8)
+always3.1.1D.v	NO-XLATE	-	-	-	12	intra-assignment timing control (#40:8)
+always3.1.1F.v	NO-XLATE	-	-	-	12	intra-assignment timing control (#41:8)
+always3.1.1E.v	NO-XLATE	-	-	-	13	intra-assignment timing control (#41:8)
+always3.1.1G.v	NO-XLATE	-	-	-	12	type 'event' has no IR representation (#25:7)
+always3.1.1I.v	NO-XLATE	-	-	-	13	intra-assignment timing control (#56:8)
+always3.1.1J.v	NO-XLATE	-	-	-	13	intra-assignment timing control (#56:8)
+always3.1.1H.v	NO-XLATE	-	-	-	14	type 'event' has no IR representation (#25:7)
+always3.1.1K.v	NO-XLATE	-	-	-	12	type 'event' has no IR representation (#25:7)
+always3.1.3B2.v	NO-XLATE	-	-	-	12	procedural continuous assignment (`assign`) (#38:11)
+always3.1.3F2.v	NO-XLATE	-	-	-	10	procedural continuous assignment (`force`) (#40:12)
+always3.1.3E2.v	NO-XLATE	-	-	-	12	procedural continuous assignment (`force`) (#37:12)
+always3.1.3D2.v	NO-XLATE	-	-	-	14	procedural continuous assignment (`force`) (#38:12)
+always3.1.4D.v	NO-XLATE	-	-	-	15	min:typ:max expression (#33:11)
+always3.1.4E.v	NO-XLATE	-	-	-	15	min:typ:max expression (#48:11)
+always3.1.11A.v	MATCH-PASS	HOLDS	10	yes	146	-
+addsr.v	MATCH-PASS	HOLDS	10	yes	147	-
+always3.1.11B.v	MATCH-PASS	HOLDS	10	yes	174	-
+always3.1.4B.v	MATCH-PASS	HOLDS	10	yes	121	-
+always3.1.4A.v	MATCH-PASS	HOLDS	10	yes	123	-
+always3.1.4G.v	MATCH-PASS	HOLDS	10	yes	146	-
+always3.1.4H.v	MATCH-PASS	HOLDS	10	yes	171	-
+always3.1.4F.v	MATCH-PASS	HOLDS	20	yes	253	-
+always3.1.4C.v	MATCH-PASS	HOLDS	20	yes	306	-
+always3.1.4I.v	MATCH-PASS	HOLDS	20	yes	282	-
+always3.1.5B.v	MISMATCH-FAIL	VIOLATED	20	yes	310	14 states / 13 micro-steps
+always3.1.5A.v	MISMATCH-FAIL	VIOLATED	20	yes	311	14 states / 13 micro-steps
+always3.1.6B.v	IR-REJECT	-	10	-	21	unsupported in emit_trans: ( atomic 1 ... ) does not terminate: step*_{l,A} loops forever inside a single transition through position(s) [1, 7, 13, 19]: rule Always' has no successor state for this firing (B7 / #32)
+always3.1.5C.v	MISMATCH-FAIL	VIOLATED	20	yes	289	14 states / 13 micro-steps
+always3.1.7A.v	NO-XLATE	-	-	-	15	`forever` loop (translated only under --loops) (#52:9)
+always3.1.5D.v	MISMATCH-FAIL	VIOLATED	20	yes	308	14 states / 13 micro-steps
+always3.1.5E.v	MISMATCH-FAIL	VIOLATED	20	yes	287	14 states / 13 micro-steps
+always3.1.7C.v	NO-XLATE	-	-	-	13	`while` loop (translated only under --loops) (#53:9)
+always3.1.5F.v	MISMATCH-FAIL	VIOLATED	20	yes	288	14 states / 13 micro-steps
+always3.1.8A.v	NO-XLATE	-	-	-	17	`wait` (#26:8)
+always3.1.9C.v	NO-XLATE	-	-	-	17	intra-assignment timing control (#27:3)
+always3.1.9D.v	NO-XLATE	-	-	-	17	`disable` (#45:11)
+arith-unknown.v	MATCH-PASS	HOLDS	10	yes	148	-
+always3.1.7B.v	MATCH-PASS	HOLDS	20	yes	384	-
+andnot1.v	MATCH-PASS	HOLDS	20	yes	336	-
+always3.1.7D.v	MATCH-PASS	HOLDS	20	yes	383	-
+array_select.v	NO-XLATE	-	-	-	15	unpacked array of 'real' (only four-state scalar and packed-vector elements have a scalarized form) (#8:8)
+always3.1.6D.v	MATCH-PASS	HOLDS	20	yes	557	-
+assign3.2B.v	NO-XLATE	-	-	-	17	'main.a' is driven by more than one block (#31:8)
+array6.v	MATCH-PASS	HOLDS	10	yes	273	-
+assign3.2C.v	NO-XLATE	-	-	-	15	procedural continuous assignment (`assign`) (#34:5)
+assign3.2D.v	NO-XLATE	-	-	-	16	procedural continuous assignment (`assign`) (#34:5)
+assign3.2E.v	NO-XLATE	-	-	-	16	lvalue of procedural assign/deassign must be a variable or concatenation of variables -- bit-selects, part-selects, and references to nets are disallowed (#34)
+assign_deassign_pv.v	NO-XLATE	-	-	-	17	lvalue of procedural assign/deassign must be a variable or concatenation of variables -- bit-selects, part-selects, and references to nets are disallowed (#13)
+assign_delay.v	NO-XLATE	-	-	-	16	continuous-assign delay (#28:15)
+always3.1.6A.v	MATCH-PASS	HOLDS	40	yes	740	-
+array_word_width2.v	MATCH-PASS	HOLDS	10	yes	168	-
+always3.1.6C.v	MATCH-PASS	HOLDS	40	yes	769	-
+assign_add.v	MATCH-PASS	HOLDS	10	yes	175	-
+assign_mem1.v	MATCH-PASS	HOLDS	10	yes	227	-
+assign_nb1.v	NO-XLATE	-	-	-	19	intra-assignment timing control (#29:5)
+assign_nb2.v	NO-XLATE	-	-	-	17	intra-assignment timing control (#33:8)
+assign3.2A.v	MATCH-PASS	HOLDS	20	yes	964	-
+attrib01_module.v	MATCH-PASS	HOLDS	10	yes	127	-
+attrib02_port_decl.v	MATCH-PASS	HOLDS	10	yes	97	-
+attrib03_parameter.v	MATCH-PASS	HOLDS	10	yes	150	-
+attrib04_net_var.v	MATCH-PASS	HOLDS	10	yes	174	-
+attrib05_port_conn.v	MATCH-PASS	HOLDS	10	yes	153	-
+assign_deq.v	MATCH-PASS	HOLDS	20	yes	1561	-
+addwide.v	MATCH-PASS	HOLDS	40	yes	2944	-
+attrib06_operator_suffix.v	MATCH-PASS	HOLDS	10	yes	222	-
+attrib07_func_call.v	MATCH-PASS	HOLDS	10	yes	247	-
+assign_le.v	MATCH-PASS	HOLDS	20	yes	1805	-
+attrib.v	NO-XLATE	-	-	-	18	event control in an initial block (#16:4)
+attrib08_mod_inst.v	MATCH-PASS	HOLDS	10	yes	95	-
+attrib09_case.v	MATCH-PASS	HOLDS	10	yes	102	-
+assign_ge.v	MATCH-PASS	HOLDS	20	yes	1886	-
+block_only_with_var_def.v	NO-XLATE	-	-	-	13	'a.x' is declared more than once (variable vs variable) (#6:9)
+bitwidth2.v	MATCH-PASS	HOLDS	10	yes	150	-
+bnot.v	MATCH-PASS	HOLDS	10	yes	176	-
+br1001.v	NO-REFERENCE	HOLDS	10	yes	98	-
+br1019.v	NO-XLATE	-	-	-	14	procedural continuous assignment (`force`) (#22:3)
+br605a.v	NO-XLATE	-	-	-	16	procedural continuous assignment (`assign`) (#7:3)
+blankport.v	MATCH-PASS	HOLDS	10	yes	273	-
+br605b.v	NO-XLATE	-	-	-	19	procedural continuous assignment (`assign`) (#7:3)
+br931.v	NO-XLATE	-	-	-	17	`fork ... join` (#24:1)
+br935.v	NO-XLATE	-	-	-	14	type 'event' has no IR representation (#3:9)
+br946.v	NO-XLATE	-	-	-	17	procedural continuous assignment (`assign`) (#7:3)
+attrib_expr.v	MATCH-PASS	HOLDS	10	yes	424	-
+assign_neq.v	MATCH-PASS	HOLDS	20	yes	1887	-
+br955.v	NO-XLATE	-	-	-	21	signed exponent to ** (#90:12)
+bitwidth.v	MATCH-PASS	HOLDS	10	yes	450	-
+br1027.v	MATCH-PASS	HOLDS	10	yes	200	-
+br967.v	NO-XLATE	-	-	-	17	repeat count is not a constant integer (#6:11)
+br968.v	NO-XLATE	-	-	-	18	type 'real' has no IR representation (#5:8)
+br919.v	MATCH-PASS	HOLDS	10	yes	178	-
+br971.v	NO-XLATE	-	-	-	16	procedural continuous assignment (`assign`) (#11:3)
+br965.v	MATCH-PASS	HOLDS	10	yes	123	-
+br961.v	MATCH-PASS	HOLDS	10	yes	171	-
+br948.v	MATCH-PASS	HOLDS	10	yes	200	-
+br990.v	MATCH-PASS	HOLDS	10	yes	99	-
+br_gh13.v	MATCH-PASS	HOLDS	10	yes	100	-
+br_gh103.v	MATCH-PASS	HOLDS	10	yes	122	-
+br_gh12.v	MATCH-PASS	HOLDS	10	yes	120	-
+br999.v	MATCH-PASS	HOLDS	10	yes	173	-
+br_gh162.v	NO-XLATE	-	-	-	22	constant '65536'd120211795824410787898744341093615345026...e19690' cannot be represented in the IR (#5:20)
+br972.v	MATCH-PASS	HOLDS	20	yes	253	-
+br991a.v	MATCH-FAIL	VIOLATED	20	yes	292	18 states / 17 micro-steps
+br_gh14.v	MATCH-PASS	HOLDS	10	yes	98	-
+br_gh199b.v	MATCH-PASS	HOLDS	10	yes	97	-
+br_gh15.v	MATCH-PASS	HOLDS	10	yes	148	-
+br_gh18.v	MATCH-PASS	HOLDS	10	yes	149	-
+br_gh19a.v	MATCH-PASS	HOLDS	10	yes	96	-
+br_gh19b.v	MATCH-PASS	HOLDS	10	yes	122	-
+br_gh19.v	MATCH-PASS	HOLDS	10	yes	95	-
+br_gh22.v	MATCH-PASS	HOLDS	10	yes	147	-
+br_gh277a.v	MATCH-PASS	HOLDS	10	yes	179	-
+br_gh283c.v	MATCH-PASS	HOLDS	10	yes	450	-
+br_gh28.v	NO-XLATE	-	-	-	17	string literal (#22:20)
+br_gh283a.v	MATCH-PASS	HOLDS	10	yes	650	-
+br_gh30.v	NO-XLATE	-	-	-	18	real literal (#6:22)
+br_gh37.v	MATCH-PASS	HOLDS	10	yes	173	-
+br_gh508b.v	NO-XLATE	-	-	-	16	type 'event' has no IR representation (#3:7)
+br_gh283b.v	MATCH-PASS	HOLDS	10	yes	928	-
+br_gh621.v	NO-XLATE	-	-	-	20	timing control in an automatic task (#62:3)
+br_gh515.v	MATCH-PASS	HOLDS	10	yes	302	-
+br_gh6.v	MATCH-PASS	HOLDS	10	yes	129	-
+br_gh632.v	MATCH-PASS	HOLDS	10	yes	300	-
+br_gh7.v	MATCH-PASS	HOLDS	10	yes	100	-
+br_gh8.v	MATCH-PASS	HOLDS	10	yes	101	-
+br_gh244b.v	MATCH-PASS	HOLDS	10	yes	1599	-
+br_gh99a.v	MATCH-PASS	HOLDS	10	yes	149	-
+br_gh99d.v	NO-XLATE	-	-	-	15	real literal (#8:26)
+br_gh99f.v	NO-XLATE	-	-	-	15	$itor in expression position (#8:17)
+br_gh99b.v	MATCH-PASS	HOLDS	10	yes	174	-
+br_gh99i.v	NO-XLATE	-	-	-	14	bufif1 (#8:8)
+br_gh99l.v	MATCH-PASS	HOLDS	10	yes	149	-
+br_gh99m.v	NO-XLATE	-	-	-	18	continuous-assign delay (#8:11)
+br_gh99o.v	MATCH-PASS	HOLDS	10	yes	180	-
+br_gh99p.v	MATCH-PASS	HOLDS	10	yes	181	-
+br_gh99q.v	MATCH-PASS	HOLDS	10	yes	176	-
+br_gh99r.v	NO-XLATE	-	-	-	18	$signed in expression position (#8:17)
+br_gh9.v	MATCH-PASS	HOLDS	10	yes	377	-
+br_mw20171108.v	NO-XLATE	-	-	-	19	type 'real' has no IR representation (#4:14)
+bufif.v	NO-XLATE	-	-	-	22	bufif1 (#49:11)
+ca_force.v	NO-XLATE	-	-	-	20	procedural continuous assignment (`force`) (#29:5)
+ca_pow_synth.v	NO-XLATE	-	-	-	17	type 'real' has no IR representation (#4:8)
+ca_pow_unsigned.v	NO-XLATE	-	-	-	16	continuous-assign delay (#7:13)
+case3.8A.v	MISMATCH-FAIL	VIOLATED	10	yes	188	5 states / 4 micro-steps
+case3.8B.v	MISMATCH-FAIL	VIOLATED	10	yes	185	5 states / 4 micro-steps
+case3.8C.v	MISMATCH-FAIL	VIOLATED	10	yes	187	5 states / 4 micro-steps
+case3.8D.v	MATCH-PASS	HOLDS	40	yes	727	-
+casex3.9A.v	MATCH-PASS	HOLDS	10	yes	178	-
+casex3.9B.v	MATCH-PASS	HOLDS	10	yes	179	-
+casex3.9C.v	MATCH-PASS	HOLDS	10	yes	154	-
+br_gh199a.v	MATCH-PASS	HOLDS	10	yes	5053	-
+casex3.9D.v	MATCH-PASS	HOLDS	10	yes	178	-
+casex3.9E.v	MATCH-PASS	HOLDS	10	yes	176	-
+casez3.10A.v	MATCH-PASS	HOLDS	10	yes	179	-
+casez3.10B.v	MATCH-PASS	HOLDS	10	yes	152	-
+casez3.10C.v	MATCH-PASS	HOLDS	10	yes	152	-
+casez3.10D.v	MATCH-PASS	HOLDS	10	yes	178	-
+casez3.10E.v	MATCH-PASS	HOLDS	10	yes	177	-
+cmpi.v	MATCH-PASS	HOLDS	10	yes	99	-
+comp1001_fail3.v	MATCH-PASS	HOLDS	10	yes	226	-
+comp1001_fail4.v	MATCH-PASS	HOLDS	10	yes	201	-
+comp1001_fail5.v	MATCH-PASS	HOLDS	10	yes	153	-
+concat3.v	NO-XLATE	-	-	-	23	$random in expression position (#23:12)
+concat4.v	NO-XLATE	-	-	-	16	two independent calls of the same function in one statement (#4:38)
+concat_zero_wid_fail2.v	MATCH-PASS	HOLDS	10	yes	102	-
+cond_band.v	MATCH-PASS	HOLDS	10	yes	176	-
+cond_wide2.v	MATCH-PASS	HOLDS	10	yes	127	-
+cond_wide.v	NO-XLATE	-	-	-	17	`while` loop (translated only under --loops) (#29:7)
+const2.v	MATCH-PASS	HOLDS	10	yes	100	-
+br_gh99g.v	MATCH-PASS	HOLDS	20	yes	4888	-
+const3.v	MATCH-PASS	HOLDS	10	yes	123	-
+constadd2.v	MATCH-PASS	HOLDS	10	yes	97	-
+constadd.v	MATCH-PASS	HOLDS	10	yes	172	-
+constadd3.v	MATCH-PASS	HOLDS	10	yes	199	-
+br_gh99h.v	MATCH-PASS	HOLDS	20	yes	5218	-
+const.v	NO-XLATE	-	-	-	16	intra-assignment timing control (#42:4)
+consttern.v	MATCH-PASS	HOLDS	10	yes	100	-
+constmult.v	MATCH-PASS	HOLDS	10	yes	151	-
+contrib8.1.v	MATCH-PASS	HOLDS	10	yes	148	-
+contrib8.4.v	MATCH-PASS	HOLDS	10	yes	101	-
+contrib8.2.v	MATCH-PASS	HOLDS	10	yes	150	-
+contrib8.5.v	MATCH-PASS	HOLDS	20	yes	461	-
+credence20041209.v	NO-XLATE	-	-	-	32	type 'real' has no IR representation (#14:14)
+dangling_port.v	MATCH-PASS	HOLDS	20	yes	259	-
+deassign3.4A.v	NO-XLATE	-	-	-	18	procedural continuous assignment (`assign`) (#34:5)
+cprop.v	MATCH-PASS	HOLDS	20	yes	785	-
+decl_assign1.v	MATCH-PASS	HOLDS	10	yes	324	-
+defparam3.5.v	MATCH-PASS	HOLDS	40	yes	1205	-
+delay2.v	NO-XLATE	-	-	-	21	continuous-assign delay (#72:12)
+delay3.v	NO-XLATE	-	-	-	19	continuous-assign delay (#10:21)
+delay4.v	NO-XLATE	-	-	-	18	continuous-assign delay (#10:23)
+delay5.v	NO-XLATE	-	-	-	19	net delay (#8:21)
+delay_assign_nb2.v	NO-XLATE	-	-	-	17	intra-assignment timing control (#33:7)
+delay_assign_nb.v	NO-XLATE	-	-	-	17	intra-assignment timing control (#37:7)
+delayed_comp_reduct.v	NO-XLATE	-	-	-	16	continuous-assign delay (#8:13)
+dff1.v	NO-XLATE	-	-	-	15	event control in an initial block (#31:4)
+disable3.6A.v	NO-XLATE	-	-	-	19	`disable` (#65:5)
+disable3.6B.v	NO-XLATE	-	-	-	18	`fork ... join` (#64:5)
+disable_cleanup.v	NO-XLATE	-	-	-	19	`forever` loop (translated only under --loops) (#13:3)
+disable_fork.v	NO-XLATE	-	-	-	17	`fork ... join` (#24:7)
+disblock.v	NO-XLATE	-	-	-	17	`while` loop (translated only under --loops) (#35:8)
+eq.v	MATCH-PASS	HOLDS	10	yes	126	-
+escape1.v	NO-XLATE	-	-	-	20	name '$I178' cannot be represented in the IR (#35:8)
+event2.v	NO-XLATE	-	-	-	17	type 'event' has no IR representation (#26:10)
+event3.15.v	NO-XLATE	-	-	-	17	type 'event' has no IR representation (#26:7)
+defparam.v	MATCH-PASS	HOLDS	20	yes	1661	-
+event_list.v	NO-XLATE	-	-	-	19	type 'event' has no IR representation (#25:10)
+event_list2.v	MATCH-PASS	HOLDS	20	yes	338	-
+extend.v	MATCH-PASS	HOLDS	10	yes	180	-
+for3.16A.v	MATCH-PASS	HOLDS	10	yes	127	-
+force1.v	NO-XLATE	-	-	-	19	procedural continuous assignment (`force`) (#34:7)
+force2.v	NO-XLATE	-	-	-	18	procedural continuous assignment (`force`) (#32:7)
+force3.17A.v	NO-XLATE	-	-	-	16	procedural continuous assignment (`force`) (#40:4)
+force3.17B.v	NO-XLATE	-	-	-	16	procedural continuous assignment (`force`) (#41:4)
+force3.17C.v	NO-XLATE	-	-	-	17	procedural continuous assignment (`force`) (#40:4)
+force_lval_part.v	NO-XLATE	-	-	-	17	elaboration refused a statement: lvalue of force/release must be a net, a variable, a constant select of a net, or a concatenation of these (#16:11)
+force_release_reg_pv.v	NO-XLATE	-	-	-	18	elaboration refused a statement: lvalue of force/release must be a net, a variable, a constant select of a net, or a concatenation of these (#14:14)
+force_release_wire8_pv.v	NO-XLATE	-	-	-	20	continuous-assign drive strength (#6:25)
+force_release_wire_pv.v	NO-XLATE	-	-	-	19	procedural continuous assignment (`force`) (#15:8)
+fork1.v	NO-XLATE	-	-	-	18	`fork ... join` (#30:5)
+fork3.19A.v	NO-XLATE	-	-	-	17	`fork ... join` (#29:5)
+fork3.19B.v	NO-XLATE	-	-	-	18	`fork ... join` (#29:5)
+function2.v	NO-XLATE	-	-	-	18	$write (#13:17)
+fr47.v	MATCH-PASS	HOLDS	10	yes	327	-
+function3.11B.v	MATCH-PASS	HOLDS	10	yes	727	-
+function3.11D.v	MATCH-PASS	HOLDS	10	yes	227	-
+function3.11F.v	MATCH-PASS	HOLDS	10	yes	179	-
+function3.v	MATCH-PASS	HOLDS	10	yes	302	-
+function6.v	MATCH-PASS	HOLDS	10	yes	150	-
+function3.11C.v	MATCH-PASS	HOLDS	10	yes	1405	-
+function_exp.v	MATCH-PASS	HOLDS	10	yes	175	-
+galan.v	MATCH-PASS	HOLDS	10	yes	101	-
+con_tri.v	MATCH-PASS	HOLDS	40	yes	29797	-
+ga_mod2.v	MATCH-PASS	HOLDS	40	yes	1350	-
+assign_mem2.v	TIMEOUT	-	10	-	45239	-
+complex_lidx.v	TIMEOUT	-	20	-	51481	-
+br_gh330.v	MATCH-PASS	HOLDS	10	yes	60465	-
+array7.v	TIMEOUT	-	10	-	69072	-
+gate_connect1.v	NO-XLATE	-	-	-	16	gate terminal wider than one bit (#11:18)
+ga_mod1.v	TIMEOUT	-	20	-	144723	-
+ga_and.v	TIMEOUT	-	20	-	148189	-
+gen_case_opt1.v	MATCH-PASS	HOLDS	10	yes	178	-
+gen_case_opt2.v	MATCH-PASS	HOLDS	10	yes	154	-
+gen_case_opt3.v	MATCH-PASS	HOLDS	10	yes	100	-
+generate_case2.v	MATCH-PASS	HOLDS	10	yes	332	-
+generate_case3.v	MATCH-PASS	HOLDS	10	yes	152	-
+generate_case.v	MATCH-PASS	HOLDS	10	yes	206	-
+br_gh244a.v	TIMEOUT	-	200	-	172408	-
+ga_mod.v	TIMEOUT	-	20	-	142072	-
+hello1.v	MATCH-PASS	HOLDS	10	yes	104	-
+hierspace.v	MATCH-PASS	HOLDS	20	yes	269	-
+ga_nand.v	TIMEOUT	-	20	-	148690	-
+idiv2.v	MATCH-PASS	HOLDS	10	yes	1252	-
+ifdef1.v	MATCH-PASS	HOLDS	10	yes	99	-
+inout2.v	NO-XLATE	-	-	-	15	'main.a' has overlapping but unequal driver ranges (#42:11)
+inout3.v	NO-XLATE	-	-	-	19	'main.qh' is driven by more than one block (#34:11)
+inout4.v	MATCH-PASS	HOLDS	20	yes	887	-
+inout.v	NO-XLATE	-	-	-	24	'a' is bound by more than one port entry (repeated or bit-sliced port) (#22:7)
+integer1lt.v	MATCH-PASS	HOLDS	10	yes	379	-
+integer2le.v	NO-XLATE	-	-	-	20	loop bound does not name the loop variable (#67:19)
+integer3gt.v	MATCH-PASS	HOLDS	10	yes	327	-
+integer4ge.v	MATCH-PASS	HOLDS	10	yes	379	-
+integer5.v	MATCH-PASS	HOLDS	10	yes	252	-
+land2.v	NO-XLATE	-	-	-	18	declaration assignment on a connected port's net (#81:11)
+land3.v	NO-XLATE	-	-	-	24	event control in an initial block (#53:4)
+landor1.v	MATCH-PASS	HOLDS	10	yes	100	-
+ldelay1.v	NO-XLATE	-	-	-	17	gate delay (#28:11)
+ldelay2.v	NO-XLATE	-	-	-	15	gate delay (#28:11)
+lh_catadd.v	MATCH-PASS	HOLDS	10	yes	201	-
+lh_memcat2.v	MATCH-PASS	HOLDS	10	yes	180	-
+lh_memcat3.v	MATCH-PASS	HOLDS	10	yes	177	-
+lh_varindx2.v	MATCH-PASS	HOLDS	10	yes	226	-
+lh_varindx4.v	MATCH-PASS	HOLDS	20	yes	560	-
+lh_varindx5.v	MATCH-PASS	HOLDS	20	yes	560	-
+lh_varindx.v	MATCH-PASS	HOLDS	20	yes	385	-
+ga_xnor.v	TIMEOUT	-	20	-	139887	-
+genloop.v	TIMEOUT	-	10	-	45103	-
+ga_nor.v	TIMEOUT	-	20	-	151711	-
+mem2port.v	MATCH-PASS	HOLDS	40	yes	3379	-
+meminit2.v	NO-XLATE	-	-	-	15	unpacked array of 'integer' (only four-state scalar and packed-vector elements have a scalarized form) (#27:15)
+meminit.v	MATCH-PASS	HOLDS	10	yes	127	-
+memref.v	NO-XLATE	-	-	-	19	string literal (#19:16)
+mhead_task.v	MATCH-PASS	HOLDS	10	yes	100	-
+mixed_width_case.v	NO-XLATE	-	-	-	20	type 'real' has no IR representation (#31:35)
+ga_or.v	TIMEOUT	-	20	-	154498	-
+module3.12A.v	NO-XLATE	-	-	-	18	declaration assignment on a connected port's net (#42:13)
+module3.12B.v	NO-XLATE	-	-	-	18	declaration assignment on a connected port's net (#24:9)
+module_nonansi_time1.v	MATCH-PASS	HOLDS	10	yes	277	-
+module_nonansi_time2.v	MATCH-PASS	HOLDS	10	yes	302	-
+module_nonansi_vec1.v	MATCH-PASS	HOLDS	10	yes	152	-
+module_nonansi_vec2.v	MATCH-PASS	HOLDS	10	yes	153	-
+module_output_port_var1.v	MATCH-PASS	HOLDS	10	yes	478	-
+modulus2.v	MATCH-PASS	HOLDS	10	yes	304	-
+memassign.v	MATCH-PASS	HOLDS	40	yes	14167	-
+mult16.v	NO-XLATE	-	-	-	22	`forever` loop (translated only under --loops) (#106:4)
+modulus.v	MATCH-PASS	HOLDS	40	yes	6560	-
+mult2.v	NO-XLATE	-	-	-	29	$signed in expression position (#70:7)
+muxtest.v	MATCH-PASS	HOLDS	40	yes	830	-
+nb_assign.v	NO-XLATE	-	-	-	20	type 'real' has no IR representation (#5:8)
+nb_delay.v	NO-XLATE	-	-	-	22	type 'real' has no IR representation (#9:8)
+nblkorder.v	MATCH-PASS	HOLDS	40	yes	873	-
+negative_genvar.v	NO-XLATE	-	-	-	20	negative-indexed unpacked array/memory (#3:19)
+param_add.v	MATCH-PASS	HOLDS	10	yes	102	-
+param_and2.v	MATCH-PASS	HOLDS	10	yes	102	-
+param_and.v	MATCH-PASS	HOLDS	10	yes	102	-
+param_band.v	MATCH-PASS	HOLDS	10	yes	103	-
+param_binv.v	MATCH-PASS	HOLDS	10	yes	101	-
+param_bor.v	MATCH-PASS	HOLDS	10	yes	101	-
+param_concat.v	MATCH-PASS	HOLDS	10	yes	102	-
+param_eq3.v	MATCH-PASS	HOLDS	10	yes	103	-
+param_expr.v	MATCH-PASS	HOLDS	10	yes	102	-
+param_mod.v	MATCH-PASS	HOLDS	10	yes	102	-
+param_select2.v	MATCH-PASS	HOLDS	10	yes	153	-
+param_select3.v	MATCH-PASS	HOLDS	10	yes	234	-
+param_select.v	MATCH-PASS	HOLDS	10	yes	103	-
+param_string.v	VACUOUS	HOLDS	200	no	818	-
+param_tern2.v	MATCH-PASS	HOLDS	10	yes	352	-
+param_tern.v	MATCH-PASS	HOLDS	10	yes	304	-
+param_test4.v	MATCH-PASS	HOLDS	10	yes	101	-
+patch1268.v	NO-XLATE	-	-	-	20	intra-assignment timing control (#12:3)
+pca1.v	NO-XLATE	-	-	-	21	procedural continuous assignment (`assign`) (#33:15)
+p_monta.v	NO-XLATE	-	-	-	21	intra-assignment timing control (#30:5)
+port-test5.v	MISMATCH-FAIL	VIOLATED	10	yes	188	5 states / 4 micro-steps
+port-test6.v	MISMATCH-FAIL	VIOLATED	10	yes	265	5 states / 4 micro-steps
+posedge.v	MATCH-PASS	HOLDS	20	yes	340	-
+pow_ca_signed.v	NO-XLATE	-	-	-	20	type 'real' has no IR representation (#10:21)
+pow_ca_unsigned.v	NO-XLATE	-	-	-	19	type 'real' has no IR representation (#10:14)
+pow-ca.v	NO-XLATE	-	-	-	24	signed exponent to ** (#11:32)
+pow-const.v	MATCH-PASS	HOLDS	10	yes	184	-
+pow-proc.v	NO-XLATE	-	-	-	22	signed exponent to ** (#19:11)
+pow_signed.v	NO-XLATE	-	-	-	20	signed exponent to ** (#9:11)
+pow_unsigned.v	NO-XLATE	-	-	-	17	constant '200'd129246970711410574198657608135931695869...e22' cannot be represented in the IR (#26:14)
+pr1022.v	MATCH-PASS	HOLDS	10	yes	125	-
+pr1024.v	NO-XLATE	-	-	-	20	`wait` (#8:7)
+pr1072.v	MATCH-PASS	HOLDS	10	yes	281	-
+idiv1.v	TIMEOUT	-	80	-	79259	-
+pr1101.v	MATCH-PASS	HOLDS	10	yes	202	-
+pr1115.v	MATCH-PASS	HOLDS	10	yes	203	-
+mult1.v	MATCH-PASS	HOLDS	80	yes	42582	-
+pr1353345b.v	MATCH-PASS	HOLDS	40	yes	4267	-
+pr1367855.v	MATCH-PASS	HOLDS	10	yes	304	-
+pr136.v	NO-XLATE	-	-	-	19	$write (#44:13)
+pr1380261.v	MATCH-PASS	HOLDS	10	yes	534	-
+pr1421777.v	MATCH-PASS	HOLDS	10	yes	204	-
+pr142.v	NO-XLATE	-	-	-	22	event control in an initial block (#46:4)
+pr1444055.v	NO-XLATE	-	-	-	23	continuous-assign delay (#6:13)
+pr1449749a.v	MATCH-PASS	HOLDS	10	yes	156	-
+pr1455873.v	MATCH-PASS	HOLDS	10	yes	205	-
+pr1465769.v	MATCH-PASS	HOLDS	10	yes	377	-
+pr1474283.v	NO-XLATE	-	-	-	21	type 'real' has no IR representation (#5:14)
+pr1474316.v	MATCH-PASS	HOLDS	10	yes	181	-
+pr1474318.v	MATCH-PASS	HOLDS	10	yes	177	-
+pr1477190.v	NO-XLATE	-	-	-	21	procedural continuous assignment (`force`) (#13:7)
+pr1478121.v	MATCH-PASS	HOLDS	10	yes	205	-
+pr1353345.v	MATCH-PASS	HOLDS	40	yes	4157	-
+pr1478988.v	MATCH-PASS	HOLDS	10	yes	180	-
+pr1489568.v	MATCH-PASS	HOLDS	10	yes	330	-
+pr1491355.v	NO-XLATE	-	-	-	21	type 'real' has no IR representation (#3:9)
+pr1508882.v	MATCH-PASS	HOLDS	10	yes	306	-
+pr1510724.v	MATCH-PASS	HOLDS	10	yes	183	-
+pr1515168.v	MATCH-PASS	HOLDS	10	yes	178	-
+pr1522570.v	MATCH-PASS	HOLDS	10	yes	581	-
+pr1530426.v	MATCH-PASS	HOLDS	10	yes	103	-
+pr1561597.v	MATCH-PASS	HOLDS	10	yes	103	-
+pr1565544.v	MATCH-PASS	HOLDS	10	yes	354	-
+pr1565699b.v	MATCH-PASS	HOLDS	20	yes	439	-
+pr1570451b.v	NO-XLATE	-	-	-	35	intra-assignment timing control (#19:7)
+pr1570451.v	NO-XLATE	-	-	-	16	intra-assignment timing control (#13:7)
+pr1570635b.v	MATCH-PASS	HOLDS	10	yes	303	-
+pr1570635.v	NO-XLATE	-	-	-	21	$write (#28:7)
+pr1581580.v	MISMATCH-FAIL	VIOLATED	10	yes	190	6 states / 5 micro-steps
+pr1601896.v	MATCH-PASS	HOLDS	10	yes	102	-
+pr1601898.v	MATCH-PASS	HOLDS	10	yes	102	-
+pr1603918.v	MATCH-PASS	HOLDS	80	yes	1335	-
+pr1612693.v	MATCH-PASS	HOLDS	10	yes	175	-
+pr1625912.v	NO-XLATE	-	-	-	20	type 'real' has no IR representation (#9:12)
+pr1637208.v	MATCH-PASS	HOLDS	40	yes	11814	-
+pr1650842.v	NO-XLATE	-	-	-	19	$write (#20:6)
+pr1657307.v	NO-XLATE	-	-	-	18	unpacked array of 'integer' (only four-state scalar and packed-vector elements have a scalarized form) (#2:12)
+genvar_scopes.v	TIMEOUT	-	40	-	127162	-
+ga_xor.v	TIMEOUT	-	20	-	142872	-
+pr1675789.v	MATCH-PASS	HOLDS	10	yes	560	-
+pr1690058.v	MATCH-PASS	HOLDS	10	yes	104	-
+pr1675789b.v	MATCH-PASS	HOLDS	10	yes	1197	-
+pr1691709.v	MATCH-PASS	HOLDS	10	yes	153	-
+memidx.v	MISMATCH-FAIL	VIOLATED	20	yes	92073	12 states / 11 micro-steps
+pr1693890.v	MATCH-PASS	HOLDS	10	yes	127	-
+pr1694413.v	MATCH-PASS	HOLDS	10	yes	102	-
+pr1694427.v	MISMATCH-FAIL	VIOLATED	10	yes	189	5 states / 4 micro-steps
+pr1693921.v	MATCH-PASS	HOLDS	20	yes	1351	-
+pr1695322.v	MATCH-PASS	HOLDS	10	yes	179	-
+pr1695334.v	MATCH-PASS	HOLDS	10	yes	180	-
+pr1697250.v	MATCH-PASS	HOLDS	10	yes	359	-
+pr1697732.v	MATCH-PASS	HOLDS	20	yes	364	-
+pr1701921.v	MATCH-PASS	HOLDS	10	yes	179	-
+pr1703346.v	NO-XLATE	-	-	-	20	continuous-assign drive strength (#5:33)
+pr1704726b.v	MATCH-PASS	HOLDS	10	yes	182	-
+pr1717361.v	NO-XLATE	-	-	-	21	$display banner chosen by a conditional expression (#21:17)
+pr1735822.v	NO-XLATE	-	-	-	20	$write (#18:11)
+pr1691599b.v	MATCH-PASS	HOLDS	20	yes	4145	-
+modparam.v	TIMEOUT	-	80	-	94963	-
+pr1746401.v	MATCH-PASS	HOLDS	10	yes	176	-
+pr1752353.v	MATCH-PASS	HOLDS	10	yes	375	-
+pr1695309.v	ENCODE-LIMIT	-	10	-	4534	too large to encode: ( atomic ... ) on process 8: its composed transition spans 390662 position(s) that can stop at 130051 of them, over 4 written rail(s), at least 2277931 emitted define(s) and case arm(s), past the 2000000 this encoder will spend (raise $BMC_MAX_ATOMIC to override). The usual cause is a loop `sv2vs` unrolled into thousands of positions; the same design without `--simulator-order` encodes without the chain (#89)
+pr1776485.v	MATCH-PASS	HOLDS	10	yes	177	-
+pr1777103.v	NO-REFERENCE	HOLDS	10	yes	253	-
+pr1784984.v	MATCH-PASS	HOLDS	10	yes	227	-
+pr1787423c.v	NO-XLATE	-	-	-	19	array of multi-output gate primitives (#6:8)
+pr1755629.v	MATCH-PASS	HOLDS	20	yes	1540	-
+pr1794362.v	MATCH-PASS	HOLDS	10	yes	253	-
+pr1832097a.v	NO-XLATE	-	-	-	17	procedural continuous assignment (`force`) (#13:8)
+pr1832097b.v	NO-XLATE	-	-	-	19	elaboration refused a statement: lvalue of force/release must be a net, a variable, a constant select of a net, or a concatenation of these (#11:14)
+pr1868792.v	NO-XLATE	-	-	-	16	unpacked array of 'integer' (only four-state scalar and packed-vector elements have a scalarized form) (#5:11)
+pr1812297.v	MATCH-PASS	HOLDS	10	yes	177	-
+pr1869769.v	NO-XLATE	-	-	-	18	type 'real' has no IR representation (#2:8)
+pr1869772.v	MATCH-PASS	HOLDS	10	yes	150	-
+pr1869781.v	NO-XLATE	-	-	-	19	intra-assignment timing control (#11:9)
+pr1745005.v	MATCH-PASS	HOLDS	40	yes	5035	-
+pr1875866b.v	VACUOUS	HOLDS	200	no	6379	-
+pr1877740.v	MATCH-PASS	HOLDS	10	yes	127	-
+pr1878909.v	MATCH-PASS	HOLDS	10	yes	202	-
+pr1879226.v	MATCH-PASS	HOLDS	20	yes	668	-
+pr1892959.v	MATCH-PASS	HOLDS	10	yes	231	-
+pr1901125.v	MATCH-PASS	HOLDS	10	yes	605	-
+pr1903324.v	MATCH-PASS	HOLDS	10	yes	405	-
+pr1903520.v	MATCH-PASS	HOLDS	10	yes	129	-
+pr1907192.v	NO-XLATE	-	-	-	18	non-integer elaboration-time constant (#15:15)
+pr1912843.v	MATCH-PASS	HOLDS	10	yes	430	-
+pr1913918a.v	MATCH-PASS	HOLDS	10	yes	103	-
+pr1913918b.v	NO-REFERENCE	HOLDS	10	yes	129	-
+pr1913918c.v	MATCH-PASS	HOLDS	10	yes	103	-
+pr1913937.v	MATCH-PASS	HOLDS	10	yes	257	-
+pr1916261.v	MATCH-PASS	HOLDS	10	yes	180	-
+pr1924845.v	MATCH-PASS	HOLDS	10	yes	104	-
+pr1925356.v	MATCH-PASS	HOLDS	10	yes	1581	-
+pr1932444.v	NO-XLATE	-	-	-	22	intra-assignment timing control (#11:5)
+pr1939165.v	MATCH-PASS	HOLDS	10	yes	180	-
+pr1946411.v	MATCH-PASS	HOLDS	10	yes	103	-
+pr1948110.v	NO-XLATE	-	-	-	21	type 'real' has no IR representation (#4:8)
+pr1948342.v	MATCH-PASS	HOLDS	20	yes	515	-
+pr1950282.v	MATCH-PASS	HOLDS	10	yes	780	-
+pr1956211.v	MATCH-FAIL	VIOLATED	10	yes	240	8 states / 7 micro-steps
+pr1958801.v	MATCH-PASS	HOLDS	10	yes	279	-
+pr1960625.v	MATCH-PASS	HOLDS	10	yes	155	-
+pr1087.v	VACUOUS	HOLDS	200	no	91121	-
+pr1988302.v	MATCH-PASS	HOLDS	10	yes	226	-
+pr1988310.v	MATCH-PASS	HOLDS	10	yes	179	-
+pr1990164.v	MATCH-PASS	HOLDS	10	yes	254	-
+pr1983762.v	VACUOUS	HOLDS	200	no	1325	-
+pr1992729.v	NO-XLATE	-	-	-	20	type 'real' has no IR representation (#4:13)
+pr1992244.v	MATCH-PASS	HOLDS	10	yes	179	-
+pr1489570.v	MATCH-PASS	HOLDS	10	yes	55325	-
+pr2011429.v	NO-XLATE	-	-	-	18	unpacked array of 'integer' (only four-state scalar and packed-vector elements have a scalarized form) (#8:13)
+pr2014673.v	MATCH-PASS	HOLDS	10	yes	199	-
+pr2015466.v	MATCH-PASS	HOLDS	20	yes	362	-
+pr2018235a.v	MATCH-PASS	HOLDS	10	yes	255	-
+pr2018235b.v	MATCH-PASS	HOLDS	10	yes	179	-
+pr2018305.v	MATCH-PASS	HOLDS	10	yes	102	-
+pr2036953.v	MATCH-PASS	HOLDS	10	yes	178	-
+pr2013758.v	MATCH-PASS	HOLDS	40	yes	1347	-
+pr2043324.v	MATCH-PASS	HOLDS	10	yes	231	-
+pr2076363.v	NO-XLATE	-	-	-	20	string literal (#8:13)
+pr1875866.v	VACUOUS	HOLDS	200	no	14736	-
+pr2076425.v	MATCH-PASS	HOLDS	40	yes	445	-
+pr2109179.v	MATCH-PASS	HOLDS	20	yes	1293	-
+pr2030767.v	MATCH-PASS	HOLDS	10	yes	3531	-
+pr2117488.v	MATCH-PASS	HOLDS	10	yes	177	-
+pr2121536b.v	NO-XLATE	-	-	-	20	sign-extending width conversion at an output port (#46:24)
+pr2121536.v	NO-XLATE	-	-	-	21	sign-extending width conversion at an output port (#47:24)
+pr2138979.v	NO-XLATE	-	-	-	19	$signed in expression position (#14:15)
+pr2146620c.v	MATCH-PASS	HOLDS	10	yes	101	-
+pr2148401.v	MATCH-PASS	HOLDS	10	yes	703	-
+pr2117473.v	MATCH-PASS	HOLDS	10	yes	2030	-
+pr2181249.v	MATCH-PASS	HOLDS	10	yes	126	-
+pr2190323.v	MATCH-PASS	HOLDS	10	yes	152	-
+pr2201909b.v	NO-XLATE	-	-	-	19	unpacked array of 'realtime' (only four-state scalar and packed-vector elements have a scalarized form) (#3:12)
+pr2201909.v	NO-XLATE	-	-	-	19	unpacked array of 'real' (only four-state scalar and packed-vector elements have a scalarized form) (#3:8)
+pr2202846a.v	MATCH-PASS	HOLDS	10	yes	301	-
+pr2202846b.v	MATCH-PASS	HOLDS	20	yes	817	-
+pr2208681.v	MATCH-PASS	HOLDS	10	yes	353	-
+pr2085984.v	MATCH-PASS	HOLDS	10	yes	7010	-
+pr2219441.v	MATCH-PASS	HOLDS	20	yes	439	-
+pr2224949.v	MATCH-PASS	HOLDS	10	yes	703	-
+pr2219441b.v	MATCH-PASS	HOLDS	40	yes	3229	-
+pr2166188.v	MATCH-PASS	HOLDS	10	yes	8208	-
+pr2233180.v	MATCH-PASS	HOLDS	10	yes	5283	-
+pr1740476b.v	TIMEOUT	-	20	-	49722	-
+pr2233180c.v	TIMEOUT	-	10	-	45078	-
+pr2233192.v	MATCH-PASS	HOLDS	10	yes	4528	-
+pr2270035.v	MATCH-PASS	HOLDS	10	yes	350	-
+pr2276163.v	MATCH-PASS	HOLDS	10	yes	1331	-
+pr2281479.v	MATCH-PASS	HOLDS	20	yes	666	-
+pr2305307b.v	MATCH-PASS	HOLDS	40	yes	6669	-
+pr2305307c.v	MATCH-PASS	HOLDS	10	yes	184	-
+pr2305307.v	MATCH-PASS	HOLDS	10	yes	359	-
+pr2306259.v	MATCH-PASS	HOLDS	10	yes	201	-
+pr2350934b.v	MATCH-PASS	HOLDS	10	yes	255	-
+pr2350934.v	MATCH-PASS	HOLDS	10	yes	203	-
+pr2350988.v	NO-XLATE	-	-	-	19	$display banner chosen by a conditional expression (#15:42)
+pr2352834.v	MATCH-PASS	HOLDS	10	yes	2010	-
+pr2355304b.v	MATCH-PASS	HOLDS	10	yes	152	-
+pr2355304.v	MATCH-PASS	HOLDS	10	yes	177	-
+pr2358264.v	MATCH-PASS	HOLDS	10	yes	228	-
+pr2395835.v	MATCH-PASS	HOLDS	10	yes	203	-
+pr2425055a.v	MATCH-PASS	HOLDS	10	yes	528	-
+pr2425055b.v	MATCH-PASS	HOLDS	10	yes	179	-
+pr2425055c.v	MATCH-PASS	HOLDS	10	yes	280	-
+pr2428890b.v	MATCH-PASS	HOLDS	10	yes	153	-
+pr2428890.v	MATCH-PASS	HOLDS	10	yes	102	-
+pr2233180b.v	MATCH-PASS	HOLDS	10	yes	64762	-
+pr2450244.v	MISMATCH-FAIL	VIOLATED	10	yes	187	5 states / 4 micro-steps
+pr2459681.v	MATCH-PASS	HOLDS	10	yes	152	-
+pr2470181a.v	MISMATCH-FAIL	VIOLATED	10	yes	183	6 states / 5 micro-steps
+pr2470181b.v	MATCH-FAIL	VIOLATED	10	yes	186	5 states / 4 micro-steps
+pr2503208.v	MATCH-PASS	HOLDS	10	yes	99	-
+pr2593733.v	NO-XLATE	-	-	-	17	string literal (#12:22)
+pr2597278.v	NO-XLATE	-	-	-	19	intra-assignment timing control (#11:7)
+pr2533175.v	MATCH-PASS	HOLDS	10	yes	354	-
+pr2233192b.v	MATCH-PASS	HOLDS	10	yes	56882	-
+pr2688910.v	NO-XLATE	-	-	-	17	$time in expression position (#18:26)
+pr2233192c.v	TIMEOUT	-	10	-	45085	-
+pr2721213.v	MATCH-PASS	HOLDS	10	yes	99	-
+pr2715547.v	MATCH-PASS	HOLDS	10	yes	627	-
+pr2722330a.v	MATCH-PASS	HOLDS	10	yes	302	-
+pr2722339a.v	NO-XLATE	-	-	-	20	$signed in expression position (#9:16)
+pr2722330b.v	MATCH-PASS	HOLDS	10	yes	278	-
+pr2722339b.v	NO-XLATE	-	-	-	18	$signed in expression position (#9:16)
+pr2723712.v	MATCH-PASS	HOLDS	10	yes	201	-
+pr2788686.v	NO-XLATE	-	-	-	21	type 'event' has no IR representation (#6:9)
+pr2790236.v	NO-XLATE	-	-	-	19	declaration initializer on a connected port (#3:7)
+pr273.v	MATCH-PASS	HOLDS	20	yes	486	-
+pr2818823.v	NO-XLATE	-	-	-	19	type 'real' has no IR representation (#5:8)
+pr2823711.v	MATCH-PASS	HOLDS	10	yes	204	-
+pr2605006.v	MATCH-PASS	HOLDS	10	yes	9544	-
+pr2837451.v	MATCH-PASS	HOLDS	10	yes	228	-
+pr2842185.v	MATCH-PASS	HOLDS	10	yes	177	-
+pr2849783.v	NO-XLATE	-	-	-	20	procedural continuous assignment (`force`) (#19:6)
+pr2865563.v	NO-XLATE	-	-	-	20	non-integer elaboration-time constant (#17:55)
+pr2885048.v	MATCH-PASS	HOLDS	10	yes	956	-
+pr2890322.v	MATCH-PASS	HOLDS	10	yes	279	-
+pr2901556.v	NO-XLATE	-	-	-	19	net delay (#8:17)
+pr2909386a.v	NO-XLATE	-	-	-	25	signed exponent to ** (#38:11)
+pr2909386b.v	NO-XLATE	-	-	-	28	signed exponent to ** (#15:11)
+pr2909414.v	MATCH-PASS	HOLDS	10	yes	156	-
+pr2038048.v	MATCH-PASS	HOLDS	120	yes	92317	-
+pr2913404.v	NO-XLATE	-	-	-	21	type 'real' has no IR representation (#9:19)
+pr2913416.v	MATCH-PASS	HOLDS	10	yes	207	-
+pr2913438a.v	MATCH-PASS	HOLDS	10	yes	536	-
+pr2913438b.v	MATCH-PASS	HOLDS	10	yes	278	-
+pr2918095.v	NO-XLATE	-	-	-	17	type 'real' has no IR representation (#4:8)
+pr2922063a.v	NO-XLATE	-	-	-	20	$signed in expression position (#33:20)
+pr2922063b.v	NO-XLATE	-	-	-	21	$signed in expression position (#33:20)
+pr2922063.v	NO-XLATE	-	-	-	19	$signed in expression position (#37:19)
+pr2929913.v	MATCH-PASS	HOLDS	10	yes	152	-
+pr2943394.v	NO-XLATE	-	-	-	20	type 'real' has no IR representation (#5:8)
+pr2951657.v	MATCH-PASS	HOLDS	10	yes	253	-
+pr2969724.v	NO-XLATE	-	-	-	16	type 'real' has no IR representation (#3:8)
+pr2973532.v	MATCH-PASS	HOLDS	10	yes	201	-
+pr2801134.v	MATCH-PASS	HOLDS	10	yes	19873	-
+pr2974216b.v	MISMATCH-FAIL	VIOLATED	20	yes	6180	12 states / 11 micro-steps
+pr2974216.v	MISMATCH-FAIL	VIOLATED	10	yes	1459	8 states / 7 micro-steps
+pr2974294.v	MATCH-PASS	HOLDS	10	yes	177	-
+pr2985542.v	MATCH-PASS	HOLDS	10	yes	151	-
+pr2974051.v	MATCH-PASS	HOLDS	40	yes	15014	-
+pr2991457b.v	MATCH-PASS	HOLDS	10	yes	102	-
+pr2991457.v	MATCH-PASS	HOLDS	10	yes	102	-
+pr2998515.v	MATCH-PASS	HOLDS	10	yes	404	-
+pr3011327.v	MATCH-PASS	HOLDS	10	yes	229	-
+pr3022502.v	NO-XLATE	-	-	-	20	type 'real' has no IR representation (#5:8)
+pr3024131.v	NO-XLATE	-	-	-	19	real literal (#9:27)
+pr3044843.v	MATCH-PASS	HOLDS	10	yes	353	-
+pr304.v	MATCH-PASS	HOLDS	10	yes	177	-
+pr3064511.v	MATCH-PASS	HOLDS	10	yes	203	-
+pr3077640.v	MATCH-PASS	HOLDS	10	yes	180	-
+many_drivers.v	TIMEOUT	-	120	-	240205	-
+pr307.v	MATCH-PASS	HOLDS	10	yes	1702	-
+pr3104254.v	MATCH-PASS	HOLDS	10	yes	204	-
+pr312.v	MATCH-PASS	HOLDS	10	yes	153	-
+pr3190948.v	MATCH-PASS	HOLDS	10	yes	101	-
+pr3197861.v	NO-XLATE	-	-	-	18	type 'real' has no IR representation (#4:8)
+pr3197917.v	NO-XLATE	-	-	-	17	'arg' is bound by more than one port entry (repeated or bit-sliced port) (#17:18)
+pr3292735.v	MATCH-PASS	HOLDS	10	yes	175	-
+pr3368642.v	NO-XLATE	-	-	-	20	procedural continuous assignment (`force`) (#16:3)
+pr3409749.v	NO-XLATE	-	-	-	167	constant '129'd3402823669209384634633746074317682...e5' cannot be represented in the IR (#19:17)
+pr3437290a.v	MATCH-PASS	HOLDS	10	yes	279	-
+pr3437290c.v	MATCH-PASS	HOLDS	10	yes	353	-
+pr3465541.v	NO-XLATE	-	-	-	21	gate delay (#42:29)
+pr3527022.v	NO-XLATE	-	-	-	24	non-integer elaboration-time constant (#35:7)
+pr2986528.v	MISMATCH-FAIL	VIOLATED	10	yes	13801	8 states / 7 micro-steps
+pr3557493.v	MATCH-PASS	HOLDS	10	yes	103	-
+pr3534422.v	MATCH-PASS	HOLDS	10	yes	175	-
+pr3563412.v	MATCH-PASS	HOLDS	10	yes	101	-
+pr3561350.v	MATCH-PASS	HOLDS	10	yes	302	-
+pr3592746.v	NO-XLATE	-	-	-	19	unpacked array of 'integer' (only four-state scalar and packed-vector elements have a scalarized form) (#5:9)
+pr445.v	MATCH-PASS	HOLDS	10	yes	101	-
+pr508.v	NO-XLATE	-	-	-	18	type 'event' has no IR representation (#8:20)
+pr509.v	MATCH-PASS	HOLDS	10	yes	101	-
+pr511.v	NO-XLATE	-	-	-	24	intra-assignment timing control (#203:2)
+pr564.v	NO-XLATE	-	-	-	19	$write (#32:3)
+pr578.v	MATCH-PASS	HOLDS	10	yes	251	-
+pr585.v	NO-XLATE	-	-	-	19	$write (#12:7)
+pr587.v	NO-XLATE	-	-	-	20	procedural continuous assignment (`force`) (#30:7)
+pr602.v	MATCH-PASS	HOLDS	10	yes	254	-
+pr617.v	MATCH-PASS	HOLDS	10	yes	203	-
+pr675.v	MATCH-PASS	HOLDS	10	yes	175	-
+pr678.v	NO-XLATE	-	-	-	19	type 'real' has no IR representation (#3:9)
+pr699b.v	NO-XLATE	-	-	-	19	procedural continuous assignment (`force`) (#18:5)
+pr699.v	NO-XLATE	-	-	-	19	procedural continuous assignment (`force`) (#17:5)
+pr708.v	NO-XLATE	-	-	-	19	non-integer elaboration-time constant (#7:15)
+pr710.v	NO-XLATE	-	-	-	19	`wait` (#9:2)
+pr718.v	NO-XLATE	-	-	-	18	`fork ... join` (#6:9)
+pr307a.v	MATCH-PASS	HOLDS	10	yes	15897	-
+pr3582052.v	MATCH-PASS	HOLDS	10	yes	16168	-
+pr735.v	MATCH-PASS	HOLDS	10	yes	151	-
+pr748.v	NO-XLATE	-	-	-	22	$write (#66:10)
+pr757.v	NO-XLATE	-	-	-	19	$signed in expression position (#8:19)
+pr772.v	NO-XLATE	-	-	-	19	event control in an initial block (#11:1)
+pr810.v	NO-XLATE	-	-	-	19	non-integer elaboration-time constant (#20:11)
+pr823.v	MATCH-PASS	HOLDS	10	yes	201	-
+pr841.v	NO-XLATE	-	-	-	17	`forever` loop (translated only under --loops) (#10:10)
+pr842.v	NO-XLATE	-	-	-	19	name '_foo' cannot be represented in the IR (#6:9)
+pr848.v	NO-XLATE	-	-	-	18	`forever` loop (translated only under --loops) (#8:10)
+pr856.v	MATCH-PASS	HOLDS	10	yes	100	-
+pr859.v	MATCH-PASS	HOLDS	10	yes	175	-
+pr860.v	MATCH-PASS	HOLDS	10	yes	100	-
+pr872.v	NO-XLATE	-	-	-	18	declaration initializer on a connected port (#25:24)
+pr941.v	MATCH-PASS	HOLDS	10	yes	151	-
+pr973.v	NO-XLATE	-	-	-	19	type 'real' has no IR representation (#3:9)
+pr978.v	NO-XLATE	-	-	-	19	type 'real' has no IR representation (#7:9)
+pr990.v	MATCH-PASS	HOLDS	10	yes	226	-
+prng.v	NO-XLATE	-	-	-	19	$random in expression position (#16:16)
+ptest001.v	NO-XLATE	-	-	-	17	intra-assignment timing control (#45:7)
+ptest002.v	MATCH-PASS	HOLDS	10	yes	174	-
+ptest003.v	MATCH-PASS	HOLDS	10	yes	177	-
+ptest004.v	MATCH-PASS	HOLDS	10	yes	176	-
+ptest005.v	MATCH-PASS	HOLDS	10	yes	152	-
+ptest006.v	MATCH-PASS	HOLDS	10	yes	176	-
+ptest007.v	MATCH-PASS	HOLDS	10	yes	178	-
+ptest008.v	MATCH-PASS	HOLDS	10	yes	177	-
+ptest009.v	MATCH-PASS	HOLDS	10	yes	100	-
+ptest010.v	MATCH-PASS	HOLDS	10	yes	151	-
+ptest011.v	MATCH-PASS	HOLDS	10	yes	228	-
+qmark1.v	MATCH-PASS	HOLDS	10	yes	2719	-
+qmark3.v	MATCH-PASS	HOLDS	10	yes	665	-
+qmark5.v	MATCH-PASS	HOLDS	10	yes	347	-
+qmark6.v	MATCH-PASS	HOLDS	200	yes	22313	-
+qmark.v	MATCH-PASS	HOLDS	10	yes	795	-
+pr722.v	TIMEOUT	-	10	-	45118	-
+real10.v	NO-XLATE	-	-	-	19	real literal (#6:13)
+real2.v	NO-XLATE	-	-	-	19	$time in expression position (#25:19)
+real3.v	NO-XLATE	-	-	-	20	type 'real' has no IR representation (#31:9)
+real6.v	NO-XLATE	-	-	-	19	type 'real' has no IR representation (#3:9)
+real7.v	NO-XLATE	-	-	-	18	type 'real' has no IR representation (#4:6)
+real9.v	NO-XLATE	-	-	-	20	type 'real' has no IR representation (#6:9)
+real_array_store_after_cmp.v	NO-XLATE	-	-	-	18	unpacked array of 'real' (only four-state scalar and packed-vector elements have a scalarized form) (#7:8)
+real_assign_deassign.v	NO-XLATE	-	-	-	18	type 'real' has no IR representation (#4:8)
+real_force_rel.v	NO-XLATE	-	-	-	20	type 'real' has no IR representation (#4:8)
+real_reg_force_rel.v	NO-XLATE	-	-	-	20	type 'real' has no IR representation (#4:8)
+real.v	NO-XLATE	-	-	-	19	type 'realtime' has no IR representation (#25:13)
+repeat2.v	MATCH-PASS	HOLDS	10	yes	154	-
+repeat_expr_probe.v	NO-XLATE	-	-	-	19	repeat count is not a constant integer (#10:13)
+repl_zero_wid_pass.v	MATCH-PASS	HOLDS	10	yes	177	-
+rl_pow.v	NO-XLATE	-	-	-	20	type 'real' has no IR representation (#6:8)
+rop.v	MATCH-PASS	HOLDS	10	yes	214	-
+rptconcat.v	MATCH-PASS	HOLDS	10	yes	152	-
+sched1.v	NO-XLATE	-	-	-	19	continuous-assign delay (#34:15)
+sched2.v	MATCH-PASS	HOLDS	10	yes	176	-
+schedule.v	NO-XLATE	-	-	-	20	`wait` (#33:14)
+scope1.v	MATCH-PASS	HOLDS	10	yes	151	-
+scope2.v	MATCH-PASS	HOLDS	10	yes	178	-
+scope5.v	NO-XLATE	-	-	-	18	type 'real' has no IR representation (#4:9)
+pr734.v	TIMEOUT	-	10	-	45103	-
+sdw_always1.v	MATCH-PASS	HOLDS	40	yes	6129	-
+sdw_always3.v	MATCH-PASS	HOLDS	40	yes	949	-
+sdw_array.v	MATCH-PASS	HOLDS	10	yes	631	-
+sdw_assign.v	MATCH-PASS	HOLDS	20	yes	1539	-
+sdw_dsbl.v	NO-XLATE	-	-	-	19	`disable` (#45:5)
+sdw_force.v	NO-XLATE	-	-	-	19	procedural continuous assignment (`force`) (#45:5)
+sdw_function1.v	MATCH-PASS	HOLDS	10	yes	177	-
+sdw_function2.v	MATCH-PASS	HOLDS	10	yes	176	-
+sdw_function3.v	NO-XLATE	-	-	-	17	two independent calls of the same function in one statement (#42:32)
+sdw_function4.v	MATCH-PASS	HOLDS	10	yes	177	-
+sdw_function5.v	MATCH-PASS	HOLDS	10	yes	178	-
+sdw_instmod1.v	MATCH-PASS	HOLDS	20	yes	613	-
+sdw_instmod2.v	MATCH-PASS	HOLDS	20	yes	566	-
+sdw_int.v	MATCH-PASS	HOLDS	20	yes	2968	-
+sdw_lvalconcat.v	MATCH-PASS	HOLDS	10	yes	154	-
+sdw_param1.v	MATCH-PASS	HOLDS	10	yes	202	-
+sdw_param2.v	MATCH-PASS	HOLDS	10	yes	177	-
+sdw_release.v	NO-XLATE	-	-	-	19	procedural continuous assignment (`force`) (#41:5)
+sdw_stmt002.v	MATCH-PASS	HOLDS	10	yes	309	-
+sdw_task1.v	MATCH-PASS	HOLDS	10	yes	153	-
+sdw_task2.v	MATCH-PASS	HOLDS	10	yes	152	-
+select2.v	MATCH-PASS	HOLDS	20	yes	338	-
+select4.v	MATCH-PASS	HOLDS	80	yes	3669	-
+select5.v	MATCH-PASS	HOLDS	10	yes	457	-
+select6.v	MATCH-PASS	HOLDS	10	yes	203	-
+select7.v	MATCH-PASS	HOLDS	10	yes	179	-
+select8.v	MATCH-PASS	HOLDS	10	yes	279	-
+select_padding.v	NO-XLATE	-	-	-	20	$signed in expression position (#22:14)
+select.v	MATCH-PASS	HOLDS	20	yes	4267	-
+shellho1.v	MATCH-PASS	HOLDS	10	yes	179	-
+shift2.v	MATCH-PASS	HOLDS	10	yes	178	-
+shift3.v	MATCH-PASS	HOLDS	10	yes	152	-
+shift4.v	MATCH-PASS	HOLDS	10	yes	178	-
+shift_pad.v	MATCH-PASS	HOLDS	10	yes	127	-
+signed11.v	MATCH-PASS	HOLDS	10	yes	102	-
+signed13.v	NO-XLATE	-	-	-	19	$signed in expression position (#13:18)
+signed1.v	MATCH-PASS	HOLDS	10	yes	228	-
+signed2.v	MATCH-PASS	HOLDS	10	yes	628	-
+signed3.v	MATCH-PASS	HOLDS	10	yes	502	-
+signed5.v	NO-XLATE	-	-	-	18	$signed in expression position (#37:11)
+pr2909555.v	VACUOUS	HOLDS	200	no	107848	-
+signed6.v	MATCH-PASS	HOLDS	10	yes	179	-
+signed7.v	MATCH-PASS	HOLDS	10	yes	176	-
+signed9.v	MATCH-PASS	HOLDS	10	yes	176	-
+signed_equality.v	MATCH-PASS	HOLDS	10	yes	102	-
+signed_part.v	MATCH-PASS	HOLDS	10	yes	302	-
+stask_parm1.v	MATCH-PASS	HOLDS	10	yes	101	-
+stask_sens_null_arg.v	MATCH-PASS	HOLDS	20	yes	335	-
+string1.v	MATCH-PASS	HOLDS	10	yes	100	-
+string2.v	NO-XLATE	-	-	-	18	string literal (#28:8)
+string3.v	NO-XLATE	-	-	-	18	string literal (#30:8)
+talu.v	MATCH-PASS	HOLDS	20	yes	869	-
+task3.14A.v	MATCH-PASS	HOLDS	10	yes	101	-
+task3.14B.v	MATCH-PASS	HOLDS	10	yes	102	-
+task3.14C.v	MATCH-PASS	HOLDS	10	yes	178	-
+task3.14D.v	MATCH-PASS	HOLDS	10	yes	179	-
+task3.14E.v	MATCH-PASS	HOLDS	10	yes	230	-
+task3.14F.v	NO-XLATE	-	-	-	19	`fork ... join` (#38:6)
+task_bypath.v	MATCH-PASS	HOLDS	10	yes	100	-
+task_inpad.v	MATCH-PASS	HOLDS	10	yes	378	-
+task_iotypes2.v	NO-XLATE	-	-	-	18	type 'real' has no IR representation (#6:18)
+task_iotypes.v	MATCH-PASS	HOLDS	10	yes	577	-
+sdw_always2.v	MATCH-PASS	HOLDS	80	yes	26481	-
+task_nonansi_real1.v	NO-XLATE	-	-	-	18	type 'real' has no IR representation (#7:11)
+task_nonansi_real2.v	NO-XLATE	-	-	-	18	type 'real' has no IR representation (#8:11)
+task_nonansi_vec1.v	MATCH-PASS	HOLDS	10	yes	151	-
+task_nonansi_vec2.v	MATCH-PASS	HOLDS	10	yes	101	-
+task_noop.v	MATCH-PASS	HOLDS	10	yes	202	-
+task_omemw2.v	MATCH-PASS	HOLDS	10	yes	678	-
+task_port_size.v	MATCH-PASS	HOLDS	10	yes	101	-
+task_scope.v	MATCH-PASS	HOLDS	10	yes	102	-
+tern10.v	MATCH-PASS	HOLDS	10	yes	202	-
+tern1.v	MATCH-PASS	HOLDS	10	yes	150	-
+tern4.v	MATCH-PASS	HOLDS	10	yes	98	-
+tern6.v	MATCH-PASS	HOLDS	10	yes	176	-
+tern7.v	MATCH-PASS	HOLDS	80	yes	3485	-
+tern9.v	MATCH-PASS	HOLDS	40	yes	4405	-
+test_bufif0.v	NO-XLATE	-	-	-	22	continuous-assign drive strength (#29:27)
+test_bufif1.v	NO-XLATE	-	-	-	22	continuous-assign drive strength (#29:27)
+test_notif0.v	NO-XLATE	-	-	-	22	continuous-assign drive strength (#29:27)
+test_notif1.v	NO-XLATE	-	-	-	21	continuous-assign drive strength (#30:27)
+time1.v	MATCH-PASS	HOLDS	20	yes	511	-
+pr2673846.v	TIMEOUT	-	80	-	137225	-
+time3.v	MATCH-PASS	HOLDS	20	yes	589	-
+time4.v	NO-XLATE	-	-	-	19	$time in expression position (#33:15)
+time8.v	NO-XLATE	-	-	-	19	intra-assignment timing control (#32:7)
+timescale2.v	NO-XLATE	-	-	-	18	$time in expression position (#14:13)
+tri2.v	NO-XLATE	-	-	-	17	'main.bus' has overlapping but unequal driver ranges (#3:9)
+triand.v	NO-XLATE	-	-	-	17	triand (#5:11)
+trior.v	NO-XLATE	-	-	-	19	trior (#5:10)
+types1.v	MATCH-PASS	HOLDS	10	yes	179	-
+pr2835632b.v	TIMEOUT	-	120	-	137590	-
+unary_lnot1.v	MATCH-PASS	HOLDS	10	yes	124	-
+unary_and.v	MATCH-PASS	HOLDS	80	yes	1516	-
+unary_lnot2.v	MATCH-PASS	HOLDS	10	yes	123	-
+unary_lnot3.v	MATCH-PASS	HOLDS	10	yes	126	-
+unary_minus2.v	MATCH-PASS	HOLDS	10	yes	176	-
+unary_minus1.v	MATCH-PASS	HOLDS	80	yes	6934	-
+unary_minus4.v	MATCH-PASS	HOLDS	10	yes	276	-
+unary_minus.v	MATCH-PASS	HOLDS	10	yes	176	-
+unary_nand2.v	MATCH-PASS	HOLDS	10	yes	180	-
+unary_nand.v	MATCH-PASS	HOLDS	80	yes	1539	-
+unary_nor2.v	MATCH-PASS	HOLDS	10	yes	179	-
+unary_nor.v	MATCH-PASS	HOLDS	80	yes	1313	-
+unary_not.v	MATCH-PASS	HOLDS	10	yes	177	-
+time2.v	MATCH-PASS	HOLDS	40	yes	17032	-
+unary_xnor1.v	MATCH-PASS	HOLDS	10	yes	177	-
+unary_xnor2.v	MATCH-PASS	HOLDS	10	yes	179	-
+unary_or.v	MATCH-PASS	HOLDS	80	yes	1388	-
+unary_xor.v	MATCH-PASS	HOLDS	10	yes	151	-
+uwire2.v	MATCH-PASS	HOLDS	10	yes	202	-
+undefined_shift.v	MATCH-FAIL	VIOLATED	10	yes	391	2 states / 1 micro-steps
+uwire.v	MATCH-PASS	HOLDS	10	yes	101	-
+vardly.v	MATCH-FAIL	VIOLATED	20	yes	996	18 states / 17 micro-steps
+varlsfht1.v	MATCH-PASS	HOLDS	80	yes	2592	-
+varlsfht2.v	MATCH-PASS	HOLDS	80	yes	3022	-
+varlsfht.v	MATCH-PASS	HOLDS	80	yes	2440	-
+varrshft1.v	MATCH-PASS	HOLDS	80	yes	2766	-
+varrshft2.v	MATCH-PASS	HOLDS	80	yes	3423	-
+wait1.v	NO-XLATE	-	-	-	19	`wait` (#34:7)
+wait2.v	NO-XLATE	-	-	-	18	`wait` (#34:7)
+wildsense2.v	MISMATCH-FAIL	VIOLATED	10	yes	263	9 states / 8 micro-steps
+varrshft.v	MATCH-PASS	HOLDS	80	yes	2310	-
+wildsense.v	MATCH-PASS	HOLDS	20	yes	413	-
+wireeq.v	MATCH-PASS	HOLDS	20	yes	361	-
+wirege.v	MATCH-PASS	HOLDS	20	yes	387	-
+wireland.v	MATCH-PASS	HOLDS	20	yes	361	-
+wirele.v	MATCH-PASS	HOLDS	20	yes	387	-
+signed8.v	TIMEOUT	-	10	-	46257	-
+task_mem.v	TIMEOUT	-	10	-	45690	-
+unary_minus3.v	TIMEOUT	-	10	-	45058	-
+pr1662508.v	TIMEOUT	-	120	-	311958	-
+wireadd1.v	TIMEOUT	-	10	-	45051	-
+wiremod1.v	TIMEOUT	-	10	-	45068	-
+zero_repl.v	MATCH-PASS	HOLDS	10	yes	452	-
+wiresl.v	TIMEOUT	-	10	-	45056	-
+wiresr.v	TIMEOUT	-	10	-	45065	-
+xnor_test.v	MATCH-PASS	HOLDS	10	yes	14867	-
+wiresub1.v	TIMEOUT	-	10	-	45067	-
+pr1868991a.v	TIMEOUT	-	120	-	329887	-
+wirexor1.v	TIMEOUT	-	10	-	45046	-
+ram16x1.v	MATCH-PASS	HOLDS	200	yes	193136	-
+pow_reg_unsigned.v	NO-XLATE	-	-	-	12	type 'real' has no IR representation (#10:13)
+pow_reg_signed.v	NO-XLATE	-	-	-	14	type 'real' has no IR representation (#10:20)
+pr2913927.v	NO-XLATE	-	-	-	268	`disable` (#24:30)
+br1000.v	NO-REFERENCE	HOLDS	20	yes	660	-
+pr1696137.v	ENCODE-LIMIT	-	10	-	1263	too large to encode: ( atomic ... ) on process 0: its composed transition spans 52483 position(s) that can stop at 257 of them, over 51202 written rail(s), at least 13368594 emitted define(s) and case arm(s), past the 2000000 this encoder will spend (raise $BMC_MAX_ATOMIC to override). The usual cause is a loop `sv2vs` unrolled into thousands of positions; the same design without `--simulator-order` encodes without the chain (#89)
+array4.v	ENCODE-LIMIT	-	10	-	5310	too large to encode: ( atomic ... ) on process 0: its composed transition spans 458763 position(s) that can stop at 65539 of them, over 131074 written rail(s), at least 8592228404 emitted define(s) and case arm(s), past the 2000000 this encoder will spend (raise $BMC_MAX_ATOMIC to override). The usual cause is a loop `sv2vs` unrolled into thousands of positions; the same design without `--simulator-order` encodes without the chain (#89)

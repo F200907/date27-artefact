@@ -1,0 +1,27 @@
+    Report 824 results collected from totally 824 test cases:
+    #Passed: 809
+    #Failed: 12
+    #Timeout: 0
+    #Unsupported: 0
+    #Exception caught: 3
+    #Assertion failed: 0
+
+    Following cases fail due to known reasons:
+    bufif.v: stricter-type-checker
+    ldelay1.v: ambiguity undefined-driver-output
+    casez3.10E.v: err-case
+    casez3.10D.v: err-case
+    br1000.v: err-case
+    sched2.v: bug hidden-data-race
+    br1001.v: stricter-type-checker
+    casez3.10C.v: err-case
+    gate_connect1.v: ambiguity unmatched-ports
+    force_lval_part.v: ambiguity force
+    pr2986528.v: bug hidden-data-race
+    casex3.9E.v: err-case
+    casex3.9D.v: err-case
+    pr2943394.v: ambiguity force
+    pr1662508.v: bug loss-of-newest-results
+
+Gradle Test Executor 1 finished executing tests.
+

@@ -1,0 +1,7 @@
+( block 0 ( initial  ( := top.n ( & ( & ( & top.a ( select 32'sb0 32'sb0 top.v ) ) ( select 32'sb0 32'sb0 top.p ) ) top.u ) ) ) )
+( inputs )
+( declared top.a[1] top.v[4] top.p[8] top.u[1] top.n[1] )
+( init top.a 1'b1 )
+( init top.v 4'b101 )
+( init top.p 8'b100 )
+( init top.u 1'bx )

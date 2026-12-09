@@ -1,0 +1,15 @@
+[package]
+name = "bmc-nuxmv"
+version = "0.1.0"
+edition = "2024"
+# Three binaries, so a bare `cargo run` needs a default; the banner is it.
+default-run = "bmc-nuxmv"
+
+[dependencies]
+# Only for `setrlimit` on the nuXmv child (see `nuxmv::raise_stack_limit`).
+libc = "0.2"
+lexpr = "0.2.7"
+miette = { version = "7.6.0", features = ["fancy"] }
+pest = { version = "2.8.7", features = ["pretty-print", "miette-error"] }
+pest_derive = "2.8.7"
+tempfile = "3.27.0"

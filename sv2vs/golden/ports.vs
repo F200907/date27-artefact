@@ -1,0 +1,5 @@
+( block 0 ( assign top.sq ( ~ top.clk ) ) ) ( block 1 ( assign top.y ( ^ top.a top.r ) ) ) ( block 2 ( always ( event ( ( posedge top.clk ) ) ( <= top.r top.a ) ) ) )
+( inputs top.clk[1] top.a[4] top.bus[1] )
+( declared top.y[4] top.r[4] top.sq[1] )
+( init top.y 4'bzzzz )
+( init top.sq 1'bz )

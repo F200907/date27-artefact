@@ -1,0 +1,5 @@
+( block 0 ( initial  ( ls ( := top.local_r 1'b1 ) ( := top.clk top.local_r ) ( delay 32'sb101 ( := top.clk 1'b0 ) ) ) ) )
+( block 1 ( always ( event ( ( posedge top.clk ) ( negedge top.a ) ) ( <= top.q top.a ) ) ) )
+( block 2 ( always ( event ( top.a top.q ) ( := top.b ( & top.a top.q ) ) ) ) )
+( inputs )
+( declared top.clk[1] top.a[1] top.b[1] top.q[1] top.local_r[1] )

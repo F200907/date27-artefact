@@ -1,0 +1,8 @@
+ldelay1.v | ambiguity undefined-driver-output
+force_lval_part.v pr2943394.v | ambiguity force
+gate_connect1.v | ambiguity unmatched-ports
+event_list.v br_gh508b.v pr2788686.v | ambiguity named-event
+casex3.9D.v casex3.9E.v casez3.10E.v casez3.10D.v casez3.10C.v br1000.v sqrt32.v | err-case
+bufif.v br1001.v | stricter-type-checker
+pr1662508.v | bug loss-of-newest-results
+pr2986528.v memidx.v sched2.v | bug hidden-data-race

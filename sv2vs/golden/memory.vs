@@ -1,0 +1,3 @@
+( block 0 ( initial  ( ls ( := top.mem.0 8'b1011010 ) ( ls ( if ( == top.idx 0 ) ( := top.mem.0 8'b1 ) ) ( if ( == top.idx 1 ) ( := top.mem.1 8'b1 ) ) ( if ( == top.idx 2 ) ( := top.mem.2 8'b1 ) ) ( if ( == top.idx 3 ) ( := top.mem.3 8'b1 ) ) ) ( := top.r top.mem.3 ) ( := top.r ( ? ( && ( >= top.idx 2'b0 ) ( <= top.idx 2'b11 ) ) ( ? ( select 32'sb1 32'sb1 top.idx ) ( ? ( select 32'sb0 32'sb0 top.idx ) top.mem.3 top.mem.2 ) ( ? ( select 32'sb0 32'sb0 top.idx ) top.mem.1 top.mem.0 ) ) 8'bxxxxxxxx ) ) ) ) )
+( inputs )
+( declared top.mem.0[8] top.mem.1[8] top.mem.2[8] top.mem.3[8] top.idx[2] top.r[8] )
