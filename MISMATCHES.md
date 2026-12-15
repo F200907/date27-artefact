@@ -1,13 +1,17 @@
 # Mismatches
 
-This file contains an easier to read version of the mismatches against Chen et al.'s and Lööw's results.
+This file contains an easier to read version of the mismatches against Chen et al.'s and Lööw's results. Note that the modes called `loow` and `loow-det` correspond to `Comb` and `Comb+det`.
 
 - "zero-delays impose correct order": according to our understanding of the standard, the `#0` present in the benchmark should result in a passing verdict
-- "forcing case equality": the tool wrongly maps `z` bits to `x` in `casez` comparisons for the case expressions; the standard assumes a "don't care"
-- "inlining": the tool inlines (non-recursive) functions, which introduces additional preemption points; an interpretation of the standard results in functions always executing atomically
-  - "shared function locals": several function calls read and write to the same shared variables
+- "forcing case equality": Our tool incorrectly interprets `casez` with the same semantics as `casex`. In particular, our tool only matches `z` bits with themselves whereas the standard matches `z` bits with any other bit.
+- "inlined preemption points": Our tool inlines (non-recursive) functions, carrying over any existing preemption points. The standard is ambiguous about this, with one possible interpretation treating functions as atomic.
+- "inlined shared function locals": multiple function calls may read and write to the same shared variables
 - "`z` vs `x` modelling error": the tool merges a register and wire, resulting in wrong initialization
-- "`always @*` != `always_comb` semantics": the latter is executed only after all the other processes have started already; `always @*` needs to be scheduled and then wait for any change in its inputs
+- "`always @*` vs `always_comb` semantics": depending on the preemption model in our tool, `always @*` blocks may be interpreted following both Chen et al. and the standard; or alternatively following Lööw with the same semantics as `always_comb`. Some mismatches are due to different choices in this matter.
+- "cooperative avoids data race": failures due to preemption are not possible in cooperative mode.
+- "determinism avoids data race": failures due to arbitrary scheduling are not possible in deterministic mode.
+- "initial scheduling": failures due to arbitrary prioritization of `initial` blocks.
+- "preemption of always": failures due to arbitrary preemption of `always` blocks.
 
 ## Chen et al.
 
@@ -50,17 +54,17 @@ The verdict column is ours - `MISMATCH-FAIL` means we say FAIL where Chen et al.
 
 ### `preemptive` - 9
 
-| file              | verdict       | reason                              |
-| ----------------- | ------------- | ----------------------------------- |
-| `br1000.v`        | MISMATCH-PASS | zero-delays impose correct order    |
-| `casez3.10C.v`    | MISMATCH-PASS | forcing case equality               |
-| `casez3.10D.v`    | MISMATCH-PASS | forcing case equality               |
-| `casez3.10E.v`    | MISMATCH-PASS | forcing case equality               |
-| `function3.11D.v` | MISMATCH-FAIL | inlining                            |
-| `function_exp.v`  | MISMATCH-FAIL | inlining                            |
-| `pr2890322.v`     | MISMATCH-FAIL | inlining                            |
-| `pr2885048.v`     | MISMATCH-FAIL | inlining                            |
-| `pr2909555.v`     | MISMATCH-FAIL | inlining - shared `function` locals |
+| file              | verdict       | reason                             |
+| ----------------- | ------------- | -----------------------------------|
+| `br1000.v`        | MISMATCH-PASS | zero-delays impose correct order   |
+| `casez3.10C.v`    | MISMATCH-PASS | forcing case equality              |
+| `casez3.10D.v`    | MISMATCH-PASS | forcing case equality              |
+| `casez3.10E.v`    | MISMATCH-PASS | forcing case equality              |
+| `function3.11D.v` | MISMATCH-FAIL | inlined preemption points          |
+| `function_exp.v`  | MISMATCH-FAIL | inlined preemption points          |
+| `pr2890322.v`     | MISMATCH-FAIL | inlined preemption points          |
+| `pr2885048.v`     | MISMATCH-FAIL | inlined preemption points          |
+| `pr2909555.v`     | MISMATCH-FAIL | inlined shared function locals     |
 
 ## Lööw
 
@@ -70,33 +74,33 @@ The verdict column is ours - `MISMATCH-FAIL` means we say FAIL where Lööw says
 
 | file                | verdict       | reason                             |
 | ------------------- | ------------- | ---------------------------------- |
-| `br991a.v`          | MISMATCH-PASS | `P2·P1·P2·P1·…` != `P1·P2·P2·P1·…` |
-| `pr1956211.v`       | MISMATCH-PASS | known race condition               |
-| `pr2470181b.v`      | MISMATCH-PASS | known race condition               |
-| `undefined_shift.v` | MISMATCH-PASS | known race condition               |
-| `vardly.v`          | MISMATCH-PASS | known race condition               |
+| `br991a.v`          | MISMATCH-PASS | determinism avoids data race       |
+| `pr1956211.v`       | MISMATCH-PASS | determinism avoids data race       |
+| `pr2470181b.v`      | MISMATCH-PASS | determinism avoids data race       |
+| `undefined_shift.v` | MISMATCH-PASS | determinism avoids data race       |
+| `vardly.v`          | MISMATCH-PASS | determinism avoids data race       |
 
 ### `loow` - 6
 
 | file             | verdict       | reason                                   |
 | ---------------- | ------------- | ---------------------------------------- |
-| `always3.1.5A.v` | MISMATCH-FAIL | passing only if `initial` ordered before |
-| `always3.1.5B.v` | MISMATCH-FAIL | passing only if `initial` ordered before |
-| `always3.1.5C.v` | MISMATCH-FAIL | passing only if `initial` ordered before |
-| `always3.1.5D.v` | MISMATCH-FAIL | passing only if `initial` ordered before |
-| `always3.1.5E.v` | MISMATCH-FAIL | passing only if `initial` ordered before |
-| `always3.1.5F.v` | MISMATCH-FAIL | passing only if `initial` ordered before |
+| `always3.1.5A.v` | MISMATCH-FAIL | initial scheduling |
+| `always3.1.5B.v` | MISMATCH-FAIL | initial scheduling |
+| `always3.1.5C.v` | MISMATCH-FAIL | initial scheduling |
+| `always3.1.5D.v` | MISMATCH-FAIL | initial scheduling |
+| `always3.1.5E.v` | MISMATCH-FAIL | initial scheduling |
+| `always3.1.5F.v` | MISMATCH-FAIL | initial scheduling |
 
 ### `cooperative` - 20
 
 | file             | verdict       | reason                                   |
 | ---------------- | ------------- | ---------------------------------------- |
-| `always3.1.5A.v` | MISMATCH-FAIL | passing only if `initial` ordered before |
-| `always3.1.5B.v` | MISMATCH-FAIL | passing only if `initial` ordered before |
-| `always3.1.5C.v` | MISMATCH-FAIL | passing only if `initial` ordered before |
-| `always3.1.5D.v` | MISMATCH-FAIL | passing only if `initial` ordered before |
-| `always3.1.5E.v` | MISMATCH-FAIL | passing only if `initial` ordered before |
-| `always3.1.5F.v` | MISMATCH-FAIL | passing only if `initial` ordered before |
+| `always3.1.5A.v` | MISMATCH-FAIL | initial scheduling                       |
+| `always3.1.5B.v` | MISMATCH-FAIL | initial scheduling                       |
+| `always3.1.5C.v` | MISMATCH-FAIL | initial scheduling                       |
+| `always3.1.5D.v` | MISMATCH-FAIL | initial scheduling                       |
+| `always3.1.5E.v` | MISMATCH-FAIL | initial scheduling                       |
+| `always3.1.5F.v` | MISMATCH-FAIL | initial scheduling                       |
 | `case3.8A.v`     | MISMATCH-FAIL | `always @*` != `always_comb` semantics   |
 | `case3.8B.v`     | MISMATCH-FAIL | `always @*` != `always_comb` semantics   |
 | `case3.8C.v`     | MISMATCH-FAIL | `always @*` != `always_comb` semantics   |
@@ -116,12 +120,12 @@ The verdict column is ours - `MISMATCH-FAIL` means we say FAIL where Lööw says
 
 | file              | verdict       | reason                                   |
 | ----------------- | ------------- | ---------------------------------------- |
-| `always3.1.5A.v`  | MISMATCH-FAIL | passing only if `initial` ordered before |
-| `always3.1.5B.v`  | MISMATCH-FAIL | passing only if `initial` ordered before |
-| `always3.1.5C.v`  | MISMATCH-FAIL | passing only if `initial` ordered before |
-| `always3.1.5D.v`  | MISMATCH-FAIL | passing only if `initial` ordered before |
-| `always3.1.5E.v`  | MISMATCH-FAIL | passing only if `initial` ordered before |
-| `always3.1.5F.v`  | MISMATCH-FAIL | passing only if `initial` ordered before |
+| `always3.1.5A.v`  | MISMATCH-FAIL | initial scheduling                       |
+| `always3.1.5B.v`  | MISMATCH-FAIL | initial scheduling                       |
+| `always3.1.5C.v`  | MISMATCH-FAIL | initial scheduling                       |
+| `always3.1.5D.v`  | MISMATCH-FAIL | initial scheduling                       |
+| `always3.1.5E.v`  | MISMATCH-FAIL | initial scheduling                       |
+| `always3.1.5F.v`  | MISMATCH-FAIL | initial scheduling                       |
 | `casex3.9A.v`     | MISMATCH-FAIL | preemption of `always`                   |
 | `casex3.9B.v`     | MISMATCH-FAIL | preemption of `always`                   |
 | `casex3.9C.v`     | MISMATCH-FAIL | preemption of `always`                   |
@@ -132,14 +136,14 @@ The verdict column is ours - `MISMATCH-FAIL` means we say FAIL where Lööw says
 | `casez3.10D.v`    | MISMATCH-FAIL | preemption of `always`                   |
 | `casez3.10E.v`    | MISMATCH-FAIL | preemption of `always`                   |
 | `contrib8.5.v`    | MISMATCH-FAIL | preemption of `always`                   |
-| `function3.11D.v` | MISMATCH-FAIL | inlining                                 |
-| `function_exp.v`  | MISMATCH-FAIL | inlining                                 |
+| `function3.11D.v` | MISMATCH-FAIL | inlined preemption points                |
+| `function_exp.v`  | MISMATCH-FAIL | inlined preemption points                |
 | `idiv1.v`         | MISMATCH-FAIL | preemption of `initial`                  |
 | `mult1.v`         | MISMATCH-FAIL | preemption of `initial`                  |
 | `pr2202846b.v`    | MISMATCH-FAIL | preemption of `always`                   |
-| `pr2885048.v`     | MISMATCH-FAIL | inlining                                 |
-| `pr2890322.v`     | MISMATCH-FAIL | inlining                                 |
-| `pr2909555.v`     | MISMATCH-FAIL | inlining - shared `function` locals      |
+| `pr2885048.v`     | MISMATCH-FAIL | inlined preemption points                |
+| `pr2890322.v`     | MISMATCH-FAIL | inlined preemption points                |
+| `pr2909555.v`     | MISMATCH-FAIL | inlined shared function locals           |
 | `sched2.v`        | MISMATCH-FAIL | preemption of `initial`                  |
 | `talu.v`          | MISMATCH-FAIL | preemption of `always`                   |
 | `varlsfht1.v`     | MISMATCH-FAIL | preemption of `initial`                  |
